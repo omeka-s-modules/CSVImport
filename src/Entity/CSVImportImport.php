@@ -29,7 +29,7 @@ class CSVImportImport extends AbstractEntity
     protected $undoJob;
 
     /**
-     * @Column(type="string", nullable=true)
+     * @Column(type="text", nullable=true)
      */
     protected $comment;
 
@@ -44,7 +44,7 @@ class CSVImportImport extends AbstractEntity
     protected $has_err;
 
     /**
-     * @Column(type="json_array")
+     * @Column(type="json")
      */
     protected $stats;
 

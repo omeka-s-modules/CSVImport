@@ -25,10 +25,10 @@ CREATE TABLE csvimport_import (
   id INT AUTO_INCREMENT NOT NULL,
   job_id INT NOT NULL,
   undo_job_id INT DEFAULT NULL,
-  comment VARCHAR(255) DEFAULT NULL,
+  comment LONGTEXT DEFAULT NULL,
   resource_type VARCHAR(255) NOT NULL,
   has_err TINYINT(1) NOT NULL,
-  stats LONGTEXT NOT NULL COMMENT '(DC2Type:json_array)',
+  stats LONGTEXT NOT NULL COMMENT '(DC2Type:json)',
   UNIQUE INDEX UNIQ_17B50881BE04EA9 (job_id),
   UNIQUE INDEX UNIQ_17B508814C276F75 (undo_job_id),
   PRIMARY KEY(id)
@@ -70,10 +70,11 @@ SQL;
 
     public function upgrade($oldVersion, $newVersion, ServiceLocatorInterface $serviceLocator)
     {
+        $connection = $serviceLocator->get('Omeka\Connection');
+
         if (version_compare($oldVersion, '1.1.1-rc.1', '<')) {
-            $connection = $serviceLocator->get('Omeka\Connection');
             $sql = <<<'SQL'
-ALTER TABLE csvimport_import ADD stats LONGTEXT NOT NULL COMMENT '(DC2Type:json_array)';
+ALTER TABLE csvimport_import ADD stats LONGTEXT NOT NULL COMMENT '(DC2Type:json)';
 UPDATE csvimport_import SET stats = CONCAT('{"processed":{"', resource_type, '":', added_count, '}}');
 ALTER TABLE csvimport_import DROP added_count;
 SQL;
@@ -81,6 +82,10 @@ SQL;
             foreach ($sqls as $sql) {
                 $connection->executeStatement($sql);
             }
+        }
+
+        if (version_compare($oldVersion, '2.7', '<')) {
+            $connection->executeStatement("ALTER TABLE csvimport_import MODIFY comment LONGTEXT DEFAULT NULL, MODIFY stats LONGTEXT NOT NULL COMMENT '(DC2Type:json)'");
         }
     }
 }
