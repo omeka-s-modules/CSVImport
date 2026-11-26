@@ -7,17 +7,10 @@ namespace CSVImport\Source;
  * as recommended (as stream ahead).
  */
 use Omeka\Stdlib\Message;
-use OpenSpout\Common\Type;
-use OpenSpout\Reader\Common\Creator\ReaderEntityFactory;
 use OpenSpout\Reader\ReaderInterface;
 
 abstract class AbstractSpreadsheet extends AbstractSource
 {
-    /**
-     * @var string
-     */
-    protected $readerType;
-
     /**
      * @var ReaderInterface
      */
@@ -32,7 +25,7 @@ abstract class AbstractSpreadsheet extends AbstractSource
     {
         if (!extension_loaded('zip') || !extension_loaded('xml')) {
             $this->errorMessage = new Message('To process import of a %s file, the php extensions "zip" and "xml" are required.', // @translate
-                $this->readerType);
+                $this->getFileType());
             return false;
         }
 
@@ -149,23 +142,12 @@ abstract class AbstractSpreadsheet extends AbstractSource
             $this->reset();
         }
 
-        switch ($this->readerType) {
-            case Type::CSV:
-                $this->reader = ReaderEntityFactory::createCSVReader();
-                break;
-            case Type::ODS:
-                $this->reader = ReaderEntityFactory::createODSReader();
-                break;
-        }
+        $this->reader = $this->createReader();
         try {
             $this->reader->open($this->source);
         } catch (\OpenSpout\Common\Exception\IOException $e) {
             return null;
         }
-
-        $this->reader
-            // ->setTempFolder($this->config['temp_dir'])
-            ->setShouldFormatDates(true);
 
         foreach ($this->reader->getSheetIterator() as $sheet) {
             $this->iterator = $sheet->getRowIterator();
@@ -173,4 +155,8 @@ abstract class AbstractSpreadsheet extends AbstractSource
         }
         return $this->iterator;
     }
+
+    abstract protected function createReader(): ReaderInterface;
+
+    abstract protected function getFileType(): string;
 }

@@ -1,8 +1,15 @@
 {
+    "name": "omeka-s-modules/csv-import",
+    "description": "Import and update Omeka S content (items, item sets, media, users) from a CSV, a TSV or an ODS file",
+    "type": "omeka-s-module",
+    "license": "GPL-3.0-or-later",
     "require": {
-        "openspout/openspout": "^3.7"
+        "openspout/openspout": "^4.25"
     },
     "config": {
-        "platform": {"php": "7.4"}
+        "platform": {"php": "8.1"}
+    },
+    "extra": {
+        "installer-name": "CSVImport"
     }
 }

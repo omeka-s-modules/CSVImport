@@ -1,12 +1,24 @@
 <?php
 namespace CSVImport\Source;
 
-use OpenSpout\Common\Type;
+use OpenSpout\Reader\ODS\Options;
+use OpenSpout\Reader\ODS\Reader;
 
 class OpenDocumentSpreadsheet extends AbstractSpreadsheet
 {
     protected $mediaType = 'application/vnd.oasis.opendocument.spreadsheet';
-    protected $readerType = Type::ODS;
+
+    protected function createReader(): Reader
+    {
+        $options = new Options;
+        $options->SHOULD_FORMAT_DATES = true;
+        return new Reader($options);
+    }
+
+    protected function getFileType(): string
+    {
+        return '.ods';
+    }
 
     protected function checkNumberOfColumnsByRow()
     {
