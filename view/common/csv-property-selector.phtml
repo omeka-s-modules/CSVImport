@@ -22,7 +22,7 @@ $escape = $this->plugin('escapeHtml');
                 <ul>
                     <?php foreach ($properties as $property): ?>
                     <li class='selector-child'
-                        data-child-search="<?php echo $escape($this->translate($property->label())); ?>"
+                        data-child-search="<?php echo $escape($this->translate($property->label()) . ' ' . $property->term()); ?>"
                         data-property-id="<?php echo $escape($property->id()); ?>"
                         data-property-term="<?php echo $escape($property->term()); ?>">
                         <div class="description">
