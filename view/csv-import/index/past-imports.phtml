@@ -58,7 +58,7 @@ $this->headLink()->appendStylesheet($this->assetUrl('css/csvimport.css', 'CSVImp
                 <?php endif; ?>
             </td>
             <td class='comment'>
-                <?php echo $import->comment(); ?>
+                <?php echo $escape($import->comment()); ?>
                 <?php if ($import->hasErr()): ?>
                     <p><?php echo $escape($this->translate("Problems were detected with the import. Check the job's log for details.")); ?></p>
                 <?php endif; ?>

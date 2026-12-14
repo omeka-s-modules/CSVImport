@@ -31,10 +31,10 @@ $pageTitle = isset($resourceTypeLabels[$resourceType])
         <?php endif; ?>
     </ul>
 </nav>
-<input type="hidden" name="filename" value="<?php echo $filename; ?>" />
-<input type="hidden" name="filesize" value="<?php echo $filesize; ?>" />
-<input type="hidden" name="filepath" value="<?php echo $filepath; ?>" />
-<input type="hidden" name="media_type" value="<?php echo $mediaType; ?>" />
+<input type="hidden" name="filename" value="<?php echo $escapeHtml($filename); ?>" />
+<input type="hidden" name="filesize" value="<?php echo $escapeHtml($filesize); ?>" />
+<input type="hidden" name="filepath" value="<?php echo $escapeHtml($filepath); ?>" />
+<input type="hidden" name="media_type" value="<?php echo $escapeHtml($mediaType); ?>" />
 
 <?php echo $this->formCollection($form); ?>
 
