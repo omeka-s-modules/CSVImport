@@ -1,0 +1,806 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Tomasz Sopylo <tomasz@sopylo.pl>, 2026
+# John Flatness <john@omeka.org>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
+"PO-Revision-Date: 2017-09-14 20:14+0000\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
+"Language-Team: Polish (https://app.transifex.com/omeka/teams/14184/pl/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+"Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+
+#: view/common/mapping-sidebar.phtml:4
+msgid "Add mapping: "
+msgstr "Dodaj mapowanie:"
+
+#: view/common/options-sidebar.phtml:4
+msgid "Batch edit column options"
+msgstr "Opcje edycji zbiorczej kolumny"
+
+#: view/common/options-sidebar.phtml:5
+msgid "Column options:"
+msgstr "Opcje kolumny:"
+
+#: view/common/options-sidebar.phtml:7
+msgid ""
+"Highlighted options will apply to selected column headers. Reset an option "
+"to cancel changes."
+msgstr ""
+"Podświetlone opcje będą miały zastosowanie do wybranych nagłówków kolumn. "
+"Zresetuj opcję, aby anulować zmiany."
+
+#: view/common/options-sidebar.phtml:11
+msgid "Use multivalue separator"
+msgstr "Użyj separatora wielowartościowego"
+
+#: view/common/options-sidebar.phtml:20
+msgid "Import values as private"
+msgstr "Importuj wartości jako prywatne"
+
+#: view/common/options-sidebar.phtml:28
+msgid "This will override language settings in basic import settings."
+msgstr "To nadpisze ustawienia językowe w podstawowych ustawieniach importu."
+
+#: view/common/options-sidebar.phtml:35
+msgid "Data type"
+msgstr "Typ danych"
+
+#: view/common/options-sidebar.phtml:47
+msgid "Resource identifier property"
+msgstr "Właściwość identyfikatora zasobu"
+
+#: view/common/options-sidebar.phtml:48
+msgid "This only takes effect when using the \"Omeka resource\" data type above."
+msgstr ""
+"To ma zastosowanie tylko w przypadku korzystania z powyższego typu danych "
+"\"zasób Omeka\"."
+
+#: view/csv-import/index/index.phtml:8
+msgid "Import Settings"
+msgstr "Ustawienia importu"
+
+#: view/csv-import/index/index.phtml:8 view/csv-import/index/map.phtml:19
+#: view/csv-import/index/past-imports.phtml:7
+msgid "CSV Import"
+msgstr "Import CSV"
+
+#: view/csv-import/index/map.phtml:9
+msgid "items"
+msgstr "elementy"
+
+#: view/csv-import/index/map.phtml:10
+msgid "item sets"
+msgstr "zbiory elementów"
+
+#: view/csv-import/index/map.phtml:12
+msgid "mixed resources"
+msgstr "mieszane zasoby"
+
+#: view/csv-import/index/map.phtml:13
+msgid "users"
+msgstr "użytkownicy"
+
+#: view/csv-import/index/map.phtml:16
+#, php-format
+msgid "Import settings for %s"
+msgstr "Ustawienia importu dla %s"
+
+#: view/csv-import/index/map.phtml:17
+msgid "Import settings"
+msgstr "Ustawienia importu"
+
+#: view/csv-import/index/map.phtml:27
+msgid "Map to Omeka S data"
+msgstr "Mapowanie do danych Omeka S"
+
+#: view/csv-import/index/map.phtml:29
+msgid "Basic Settings"
+msgstr "Podstawowe ustawienia"
+
+#: view/csv-import/index/map.phtml:30
+msgid "Advanced Settings"
+msgstr "Ustawienia zaawansowane"
+
+#: view/csv-import/index/map.phtml:45
+msgid "Resource type column"
+msgstr "Kolumna typu zasobu"
+
+#: view/csv-import/index/map.phtml:49
+#: view/csv-import/mapping-sidebar/item.phtml:11
+#: view/csv-import/mapping-sidebar/media-source.phtml:7
+#: view/csv-import/mapping-sidebar/media.phtml:12
+#: view/csv-import/mapping-sidebar/resource.phtml:8
+#: view/csv-import/mapping-sidebar/user.phtml:7
+msgid "Select below"
+msgstr "Wybierz poniżej"
+
+#: view/csv-import/index/map.phtml:59
+msgid "Batch edit options"
+msgstr "Opcje edycji zbiorczej"
+
+#: view/csv-import/index/map.phtml:69
+msgid "Column"
+msgstr "Kolumna"
+
+#: view/csv-import/index/map.phtml:71
+msgid "Mappings"
+msgstr "Mapowania"
+
+#: view/csv-import/index/map.phtml:80
+msgid "Select column"
+msgstr "Wybierz kolumnę"
+
+#: view/csv-import/index/map.phtml:84
+msgid "Add mapping"
+msgstr "Dodaj mapowanie"
+
+#: view/csv-import/index/map.phtml:97
+msgid "Remove mapping"
+msgstr "Usuń mapowanie"
+
+#: view/csv-import/index/map.phtml:107
+msgid "Data type:"
+msgstr "Typ danych:"
+
+#: view/csv-import/index/map.phtml:112
+msgid "Multivalue"
+msgstr "Wielowartościowy"
+
+#: view/csv-import/index/map.phtml:116
+msgid "Language:"
+msgstr "Język:"
+
+#: view/csv-import/index/map.phtml:121
+msgid "Private values"
+msgstr "Prywatne wartości"
+
+#: view/csv-import/index/map.phtml:125
+msgid "Resource identifier property:"
+msgstr "Właściwość identyfikatora zasobu:"
+
+#: view/csv-import/index/past-imports.phtml:7
+msgid "Past Imports"
+msgstr "Importy z przeszłości"
+
+#: view/csv-import/index/past-imports.phtml:20
+msgid "Undo"
+msgstr "Cofnij"
+
+#: view/csv-import/index/past-imports.phtml:24
+msgid "Action"
+msgstr "Akcja"
+
+#: view/csv-import/index/past-imports.phtml:26
+msgid "Result"
+msgstr "Wynik"
+
+#: view/csv-import/index/past-imports.phtml:51
+#: view/csv-import/index/past-imports.phtml:86
+msgid "Job details"
+msgstr "Szczegóły oferty pracy"
+
+#: view/csv-import/index/past-imports.phtml:63
+msgid ""
+"Problems were detected with the import. Check the job's log for details."
+msgstr ""
+"Wykryto problemy z importem. Sprawdź dziennik zadania, aby uzyskać "
+"szczegóły."
+
+#: view/csv-import/index/past-imports.phtml:78
+#, php-format
+msgid "Undone %s"
+msgstr "Cofnięto %s"
+
+#: view/csv-import/index/past-imports.phtml:82
+msgid "Undo in progress"
+msgstr "Cofanie w toku"
+
+#: view/csv-import/mapping-sidebar/item-set.phtml:3
+msgid "Item set-specific data"
+msgstr "Dane specyficzne dla zestawu przedmiotów"
+
+#: view/csv-import/mapping-sidebar/item.phtml:3
+msgid "Item-specific data"
+msgstr "Dane specyficzne dla przedmiotu"
+
+#: view/csv-import/mapping-sidebar/item.phtml:7
+msgid "Item set (by selected property)"
+msgstr "Zestaw elementów (według wybranej właściwości)"
+
+#: view/csv-import/mapping-sidebar/item.phtml:14
+#: view/csv-import/mapping-sidebar/media.phtml:14
+msgid "Internal ID"
+msgstr "Identyfikator wewnętrzny"
+
+#: view/csv-import/mapping-sidebar/media-source.phtml:3
+#: view/csv-import/mapping-sidebar/media-source.phtml:6
+msgid "Media source"
+msgstr "Źródło mediów"
+
+#: view/csv-import/mapping-sidebar/media.phtml:3
+msgid "Media-specific data"
+msgstr "Dane specyficzne dla mediów"
+
+#: view/csv-import/mapping-sidebar/media.phtml:7
+msgid "Item (by selected property)"
+msgstr "Element (według wybranej właściwości)"
+
+#: view/csv-import/mapping-sidebar/media.phtml:8
+msgid ""
+"There must be an item identifier to create a media. This is generally "
+"\"dcterms:identifier\", but it may be an internal id."
+msgstr ""
+"Musisz podać identyfikator przedmiotu, aby utworzyć media. Zazwyczaj jest to"
+" \"dcterms:identifier\", ale może to być również identyfikator wewnętrzny."
+
+#: view/csv-import/mapping-sidebar/resource.phtml:3
+#: view/csv-import/mapping-sidebar/resource.phtml:7
+msgid "Generic data"
+msgstr "Dane ogólne"
+
+#: view/csv-import/mapping-sidebar/resource.phtml:9
+msgid "Resource template (by label)"
+msgstr "Szablon zasobu (według etykiety)"
+
+#: view/csv-import/mapping-sidebar/resource.phtml:10
+msgid "Resource class (by term)"
+msgstr "Klasa zasobów (według terminu)"
+
+#: view/csv-import/mapping-sidebar/resource.phtml:12
+msgid "Owner (by email address)"
+msgstr "Właściciel (według adresu e-mail)"
+
+#: view/csv-import/mapping-sidebar/resource.phtml:14
+msgid "Visibility public/private"
+msgstr "Widoczność publiczna/prywatna"
+
+#: view/csv-import/mapping-sidebar/user.phtml:3
+#: view/csv-import/mapping-sidebar/user.phtml:6
+msgid "Users info"
+msgstr "Informacje o użytkownikach"
+
+#: src/Form/ImportForm.php:15
+msgid "comma"
+msgstr "przecinek"
+
+#: src/Form/ImportForm.php:16
+msgid "semi-colon"
+msgstr "średnik"
+
+#: src/Form/ImportForm.php:17
+msgid "colon"
+msgstr "kolejka"
+
+#: src/Form/ImportForm.php:18
+msgid "tabulation"
+msgstr "tabulacja"
+
+#: src/Form/ImportForm.php:19
+msgid "carriage return"
+msgstr "powrót karetki"
+
+#: src/Form/ImportForm.php:20
+msgid "space"
+msgstr "przestrzeń"
+
+#: src/Form/ImportForm.php:21
+msgid "pipe"
+msgstr "rura"
+
+#: src/Form/ImportForm.php:32
+msgid "double quote"
+msgstr "podwójny cudzysłów"
+
+#: src/Form/ImportForm.php:33
+msgid "single quote"
+msgstr "pojedynczy cudzysłów"
+
+#: src/Form/ImportForm.php:34
+msgid "hash"
+msgstr "hash"
+
+#: src/Form/ImportForm.php:58
+msgid "Spreadsheet (csv, tsv or ods)"
+msgstr "Arkusz kalkulacyjny (csv, tsv lub ods)"
+
+#: src/Form/ImportForm.php:59
+msgid ""
+"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
+" formats."
+msgstr ""
+"Plik CSV, TSV lub ODS do przesłania. Zaleca się użycie programu LibreOffice "
+"dla zgodnych formatów."
+
+#: src/Form/ImportForm.php:78
+msgid "CSV column delimiter"
+msgstr "Separator kolumny CSV"
+
+#: src/Form/ImportForm.php:79
+msgid ""
+"A single character that will be used to separate columns in the csv file."
+msgstr ""
+"Pojedynczy znak, który będzie używany do oddzielania kolumn w pliku csv."
+
+#: src/Form/ImportForm.php:93
+msgid "CSV column enclosure"
+msgstr "Zamknięcie kolumny CSV"
+
+#: src/Form/ImportForm.php:94
+msgid ""
+"A single character that will be used to separate columns in the csv file. "
+"The enclosure can be omitted when the content does not contain the "
+"delimiter."
+msgstr ""
+"Pojedynczy znak, który będzie używany do oddzielania kolumn w pliku csv. "
+"Otoczenie można pominąć, gdy zawartość nie zawiera delimitera."
+
+#: src/Form/ImportForm.php:107
+msgid "The type of data being imported"
+msgstr "Typ danych, który jest importowany"
+
+#: src/Form/ImportForm.php:112
+msgid "Mixed resources"
+msgstr "Zasoby mieszane"
+
+#: src/Form/ImportForm.php:125
+msgid "Automap with simple labels"
+msgstr "Automapa z prostymi etykietami"
+
+#: src/Form/ImportForm.php:126
+msgid ""
+"If checked, column headings that match property labels will be mapped "
+"automatically (for example, \"Title\" to dcterms:title)."
+msgstr ""
+"Jeśli zaznaczone, nagłówki kolumn, które odpowiadają etykietom właściwości, "
+"będą automatycznie mapowane (na przykład \"Tytuł\" do dcterms:title)."
+
+#: src/Form/ImportForm.php:141
+msgid "A note about the purpose or source of this import"
+msgstr "Uwaga dotycząca celu lub źródła tego importu"
+
+#: src/Form/MappingForm.php:87
+msgid ""
+"Assign a resource template to all imported resources. Specific mappings can "
+"override this setting."
+msgstr ""
+"Przypisz szablon zasobów do wszystkich importowanych zasobów. Konkretne "
+"mapowania mogą nadpisywać to ustawienie."
+
+#: src/Form/MappingForm.php:110
+msgid ""
+"Assign a resource class to all imported resources. Specific mappings can "
+"override this setting."
+msgstr ""
+"Przypisz klasę zasobów do wszystkich importowanych zasobów. Konkretne "
+"mapowania mogą nadpisywać to ustawienie."
+
+#: src/Form/MappingForm.php:131
+msgid ""
+"If not set, the default owner for new resources will be the current user."
+msgstr ""
+"Jeśli nie jest ustawiony, domyślnym właścicielem nowych zasobów będzie "
+"bieżący użytkownik."
+
+#: src/Form/MappingForm.php:139 src/Form/MappingForm.php:145
+msgid "Select a user"
+msgstr "Wybierz użytkownika"
+
+#: src/Form/MappingForm.php:156
+msgid ""
+"Set visibility for all imported resources. Specific mappings can override "
+"this setting."
+msgstr ""
+"Ustaw widoczność dla wszystkich zaimportowanych zasobów. Konkretne mapowania"
+" mogą nadpisywać to ustawienie."
+
+#: src/Form/MappingForm.php:173
+msgid "Open/closed to additions"
+msgstr "Otwarte/zamknięte na dodatki"
+
+#: src/Form/MappingForm.php:174 src/Form/MappingForm.php:224
+msgid ""
+"Set whether imported item sets are open to additions. Specific mappings can "
+"override this setting."
+msgstr ""
+"Ustaw, czy zaimportowane zestawy przedmiotów są otwarte na dodatki. "
+"Konkretne mapowania mogą nadpisywać to ustawienie."
+
+#: src/Form/MappingForm.php:177 src/Form/MappingForm.php:227
+msgid "Closed"
+msgstr "Zamknięte"
+
+#: src/Form/MappingForm.php:223
+msgid "Item sets open/closed to additions"
+msgstr "Zbiory elementów otwarte/zamknięte na dodatki"
+
+#: src/Form/MappingForm.php:242
+msgid "Item sets for items"
+msgstr "Zestawy przedmiotów dla przedmiotów"
+
+#: src/Form/MappingForm.php:261
+msgid "Sites for items"
+msgstr "Strony dla przedmiotów"
+
+#: src/Form/MappingForm.php:271
+msgid "Multivalue separator"
+msgstr "Separator wielu wartości"
+
+#: src/Form/MappingForm.php:272
+msgid "The separator to use for columns with multiple values"
+msgstr "Separator do użycia dla kolumn z wieloma wartościami"
+
+#: src/Form/MappingForm.php:287
+msgid ""
+"Language setting to apply to all imported literal data. Individual property "
+"mappings can override the setting here."
+msgstr ""
+"Ustawienie języka, które ma zastosowanie do wszystkich importowanych danych "
+"dosłownych. Indywidualne mapowania właściwości mogą nadpisywać to "
+"ustawienie."
+
+#: src/Form/MappingForm.php:310
+msgid "Create (Each row in the CSV will become a new resource)"
+msgstr "Utwórz (Każdy wiersz w pliku CSV stanie się nowym zasobem)"
+
+#: src/Form/MappingForm.php:311
+msgid ""
+"Append (Add new data to the resource, based on an identifier for an existing"
+" resource)"
+msgstr ""
+"Dodaj (Dodaj nowe dane do zasobu, na podstawie identyfikatora istniejącego "
+"zasobu)"
+
+#: src/Form/MappingForm.php:312
+msgid ""
+"Revise (Replace existing fields of the resource with data from the CSV, "
+"except if the corresponding cell in the CSV is empty)"
+msgstr ""
+"Zaktualizuj (Zastąp istniejące pola zasobu danymi z pliku CSV, z wyjątkiem "
+"sytuacji, gdy odpowiadająca komórka w pliku CSV jest pusta)"
+
+#: src/Form/MappingForm.php:313
+msgid ""
+"Update (Replace existing fields of the resource with data from the CSV, even"
+" when the corresponding cell in the CSV is empty)"
+msgstr ""
+"Aktualizuj (Zastąp istniejące pola zasobu danymi z pliku CSV, nawet gdy "
+"odpowiadająca komórka w pliku CSV jest pusta)"
+
+#: src/Form/MappingForm.php:314
+msgid ""
+"Replace (Remove all properties of the resource, then add new information "
+"from the CSV)"
+msgstr ""
+"Zastąp (Usuń wszystkie właściwości zasobu, a następnie dodaj nowe informacje"
+" z pliku CSV)"
+
+#: src/Form/MappingForm.php:315
+msgid "Delete (Delete any resources matched by the identifiers)"
+msgstr "Usuń (Usuń wszelkie zasoby odpowiadające identyfikatorom)"
+
+#: src/Form/MappingForm.php:323
+msgid ""
+"By default, an import creates new resources. Select from this dropdown to "
+"choose an alternate action for the import. For more information on each "
+"action, see <a href=\"https://omeka.org/s/docs/user-"
+"manual/modules/csvimport/#media-import-advanced-settings\" "
+"target=\"_blank\">the documentation</a>."
+msgstr ""
+"Domyślnie import tworzy nowe zasoby. Wybierz z tego rozwijanego menu, aby "
+"wybrać alternatywną akcję dla importu. Aby uzyskać więcej informacji na "
+"temat każdej akcji, zobacz <a href=\"https://omeka.org/s/docs/user-"
+"manual/modules/csvimport/#media-import-advanced-settings\" "
+"target=\"_blank\">dokumentację</a>."
+
+#: src/Form/MappingForm.php:338
+msgid "Resource identifier column"
+msgstr "Kolumna identyfikatora zasobu"
+
+#: src/Form/MappingForm.php:358
+msgid ""
+"Use this property, generally \"dcterms:identifier\", to identify the "
+"existing resources, so it will be possible to update them. One column of the"
+" file must map the selected property. In all cases, it is strongly "
+"recommended to add one ore more unique identifiers to all your resources."
+msgstr ""
+"Użyj tej właściwości, zazwyczaj \"dcterms:identifier\", aby zidentyfikować "
+"istniejące zasoby, aby możliwe było ich aktualizowanie. Jedna kolumna pliku "
+"musi mapować wybraną właściwość. W każdym przypadku zdecydowanie zaleca się "
+"dodanie jednego lub więcej unikalnych identyfikatorów do wszystkich Twoich "
+"zasobów."
+
+#: src/Form/MappingForm.php:378
+msgid "Action on unidentified resources"
+msgstr "Działania dotyczące nieznanych zasobów"
+
+#: src/Form/MappingForm.php:379
+msgid ""
+"This option determines what to do when a resource does not exist but the "
+"action applies to an existing resource (\"Append\", \"Update\", or "
+"\"Replace\"). This option is not used when the main action is \"Create\", "
+"\"Delete\" or \"Skip\"."
+msgstr ""
+"Ta opcja określa, co zrobić, gdy zasób nie istnieje, ale akcja dotyczy "
+"istniejącego zasobu (\"Dodaj\", \"Aktualizuj\" lub \"Zastąp\"). Ta opcja nie"
+" jest używana, gdy główną akcją jest \"Utwórz\", \"Usuń\" lub \"Pomiń\"."
+
+#: src/Form/MappingForm.php:381
+msgid "Skip the row"
+msgstr "Pomiń wiersz"
+
+#: src/Form/MappingForm.php:382
+msgid "Create a new resource"
+msgstr "Utwórz nowy zasób"
+
+#: src/Form/MappingForm.php:396
+msgid "Number of rows to process by batch"
+msgstr "Liczba wierszy do przetworzenia w partii"
+
+#: src/Form/MappingForm.php:397
+msgid ""
+"By default, rows are processed by 20. In some cases, to set a value of 1 may"
+" avoid issues."
+msgstr ""
+"Domyślnie wiersze są przetwarzane po 20. W niektórych przypadkach ustawienie"
+" wartości na 1 może zapobiec problemom."
+
+#: src/Controller/IndexController.php:100
+msgid "The format of the source cannot be detected."
+msgstr "Nie można wykryć formatu źródłowego."
+
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "Plik jest nieprawidłowy."
+
+#: src/Controller/IndexController.php:125
+msgid "The file has no headers."
+msgstr "Plik nie zawiera nagłówków."
+
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/IndexController.php:173
+#, php-format
+msgid "Importing in background (%sjob #%d%s)"
+msgstr "Importowanie w tle (%sjob #%d%s)"
+
+#: src/Controller/IndexController.php:187
+msgid "Invalid settings."
+msgstr "Nieprawidłowe ustawienia."
+
+#: src/Controller/IndexController.php:203
+#, php-format
+msgid "Undo in progress in the following jobs: %s"
+msgstr "Cofanie w toku w następujących zadaniach: %s"
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "Zestaw danych elementów"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "Dane zasobów"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "\"%s\" nie jest prawidłowym typem zasobu."
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr "\"%s\" (%s) nie jest prawidłowym zestawem elementów."
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr "Wymagany jest identyfikator przedmiotu, aby przetworzyć akcję \"%s\"."
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr "\"%s\" (%s) nie jest prawidłowym identyfikatorem przedmiotu."
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "\"%s\" (%s) nie jest prawidłowym identyfikatorem zasobu."
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "\"%s\" nie jest prawidłową nazwą szablonu zasobów."
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr ""
+"\"%s\" nie jest prawidłową klasą zasobów. Klasy zasobów muszą być klasami "
+"znajdującymi się na stronie Słowników."
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "\"%s\" nie jest prawidłowym adresem e-mail użytkownika."
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr "Dane multimedialne"
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr "\"%s\" (%s) nie jest prawidłowym zasobem."
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "Dane przedmiotu"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "Informacje o użytkowniku"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr "Źródło jest niezdefiniowane."
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "Źródło jest puste."
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "Brak pliku do przetworzenia."
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr "Wiersze nie mają tej samej liczby kolumn."
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "Plik nie jest zakodowany w formacie UTF-8."
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr ""
+"Aby przetworzyć import pliku %s, wymagane są rozszerzenia PHP \"zip\" i "
+"\"xml\"."
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "utwórz"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr "dodaj"
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "zrewidować"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "aktualizacja"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "zamień"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "usuń"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "pomiń"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "Plik wydaje się być pusty."
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr "Zadanie \"Import\" zostało zatrzymane: przetworzono %d wierszy."
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d puste linie zostały pominięte."
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr ""
+"Następujące identyfikatory nie są powiązane z zasobem i zostały pominięte: "
+"\"%s\"."
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr "Tryb aktualizacji \"%s\" jest obecnie nieobsługiwany dla %s."
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr "%d %s zostały zaktualizowane (%s): %s."
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr "Żaden z %d %s nie został zaktualizowany (%s)."
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d %s zostały usunięte: %s."
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr "Media do utworzenia nie jest przypisana do elementu (%s)."
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr "nieznany ingester"
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr "Wymagany jest typ zasobu, aby zaimportować zasób."
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "Typ zasobu jest pusty."
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr "Typ zasobu \"%s\" nie jest zarządzany."
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "akcja"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr "Akcja \"%s\" wymaga właściwości identyfikatora zasobu."
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr "Akcja \"%s\" nie jest obecnie dostępna dla typu zasobu \"%s\"."
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr "Akcja \"%s\" dla nieznanych zasobów nie jest zarządzana."
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
+msgstr "Zadanie \"Cofnij\" zostało zatrzymane: %d/%d zasobów przetworzonych."

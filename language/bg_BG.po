@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Tzvetan Tzvetanski <ceibg.org@gmail.com>, 2021
+# John Flatness <john@omeka.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-25 15:33-0500\n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
-"Last-Translator: Tzvetan Tzvetanski <ceibg.org@gmail.com>, 2021\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
 "Language-Team: Bulgarian (Bulgaria) (https://app.transifex.com/omeka/teams/14184/bg_BG/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,8 +27,8 @@ msgid "Add mapping: "
 msgstr "Добавяне на картографиране:"
 
 #: view/common/options-sidebar.phtml:4
-msgid "Batch edit column options:"
-msgstr "Опции за групово редактиране на колони:"
+msgid "Batch edit column options"
+msgstr "Опции за групово редактиране на колони"
 
 #: view/common/options-sidebar.phtml:5
 msgid "Column options:"
@@ -270,225 +271,105 @@ msgstr "Видимост публична / частна"
 msgid "Users info"
 msgstr "Информация за потребителя"
 
-#: src/Mapping/ItemSetMapping.php:8
-msgid "Item set data"
-msgstr "Данни за комплект от елементи"
+#: src/Form/ImportForm.php:15
+msgid "comma"
+msgstr "запетая"
 
-#: src/Mapping/UserMapping.php:8
-msgid "User info"
-msgstr "Информация за потребителя"
+#: src/Form/ImportForm.php:16
+msgid "semi-colon"
+msgstr "точка и запетая"
 
-#: src/Mapping/ItemMapping.php:8
-msgid "Item data"
-msgstr "Данни за елементите"
+#: src/Form/ImportForm.php:17
+msgid "colon"
+msgstr "двоеточие"
 
-#: src/Mapping/ResourceMapping.php:9
-msgid "Resource data"
-msgstr "Данни за ресурсите"
+#: src/Form/ImportForm.php:18
+msgid "tabulation"
+msgstr "табулация"
 
-#: src/Mapping/ResourceMapping.php:64
-#, php-format
-msgid "\"%s\" is not a valid resource type."
-msgstr "\"%s\" не е валиден тип ресурс."
+#: src/Form/ImportForm.php:19
+msgid "carriage return"
+msgstr "връщане в началото"
 
-#: src/Mapping/PropertyMapping.php:133
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource."
-msgstr ""
+#: src/Form/ImportForm.php:20
+msgid "space"
+msgstr "празно разстояние"
 
-#: src/Mapping/AbstractResourceMapping.php:240
-#, php-format
-msgid "\"%s\" (%s) is not a valid item set."
-msgstr "\"%s\" (%s) не е валиден набор от елементи."
+#: src/Form/ImportForm.php:21
+msgid "pipe"
+msgstr "pipe"
 
-#: src/Mapping/AbstractResourceMapping.php:262
-#, php-format
-msgid "An item identifier is required to process action \"%s\"."
-msgstr "Идентификатор на елемента се изисква за да започне действието \"%s\"."
+#: src/Form/ImportForm.php:32
+msgid "double quote"
+msgstr "двойни кавички"
 
-#: src/Mapping/AbstractResourceMapping.php:275
-#, php-format
-msgid "\"%s\" (%s) is not a valid item identifier."
-msgstr "„%s“ (%s) не е валиден идентификатор на елемента."
+#: src/Form/ImportForm.php:33
+msgid "single quote"
+msgstr "единични кавички"
 
-#: src/Mapping/AbstractResourceMapping.php:289
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource identifier."
-msgstr "„%s“ (%s) не е валиден идентификатор на ресурса."
+#: src/Form/ImportForm.php:34
+msgid "hash"
+msgstr "Хеш"
 
-#: src/Mapping/AbstractResourceMapping.php:303
-#: src/Mapping/AbstractResourceMapping.php:310
-#, php-format
-msgid "\"%s\" is not a valid Resource Template name."
-msgstr "\"%s\" не е валидно име на шаблон за ресурс."
+#: src/Form/ImportForm.php:58
+msgid "Spreadsheet (csv, tsv or ods)"
+msgstr "Електронна таблица (csv, tsv или ods)"
 
-#: src/Mapping/AbstractResourceMapping.php:323
-#: src/Mapping/AbstractResourceMapping.php:332
-#, php-format
+#: src/Form/ImportForm.php:59
 msgid ""
-"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
-" on the Vocabularies page."
+"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
+" formats."
 msgstr ""
-"\"%s\" не е валиден клас за ресурс. Ресурсните класове трябва да са клас, "
-"намиращ се на страницата Речници."
+"CSV, TSV или ODS файл за качване. LibreOffice се препоръчва за съвместими "
+"формати."
 
-#: src/Mapping/AbstractResourceMapping.php:346
-#: src/Mapping/AbstractResourceMapping.php:353
-#, php-format
-msgid "\"%s\" is not a valid user email address."
-msgstr "\"%s\" не е валиден потребителски имейл адрес."
+#: src/Form/ImportForm.php:78
+msgid "CSV column delimiter"
+msgstr "CSV разделител на колона"
 
-#: src/Mapping/MediaMapping.php:8
-msgid "Media data"
-msgstr "Медийни данни"
-
-#: src/Source/CsvFile.php:84
-msgid "File is not UTF-8 encoded."
-msgstr "Файлът не е кодиран в UTF-8."
-
-#: src/Source/AbstractSpreadsheet.php:34
-#, php-format
+#: src/Form/ImportForm.php:79
 msgid ""
-"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
-"required."
+"A single character that will be used to separate columns in the csv file."
+msgstr "Един символ, който ще се използва за отделяне на колони в csv файла."
+
+#: src/Form/ImportForm.php:93
+msgid "CSV column enclosure"
+msgstr "Ограждане на CSV колона"
+
+#: src/Form/ImportForm.php:94
+msgid ""
+"A single character that will be used to separate columns in the csv file. "
+"The enclosure can be omitted when the content does not contain the "
+"delimiter."
 msgstr ""
-"За да се обработи импортирането на %s файл, се изискват php разширенията "
-"\"zip\" и \"xml\"."
+"Един символ, който ще се използва за отделяне на колони в csv файла. "
+"Заграждението може да се пропусне, когато съдържанието не съдържа "
+"разделителя."
 
-#: src/Source/AbstractSource.php:74
-msgid "The source is undefined."
-msgstr "Източникът е неопределен."
+#: src/Form/ImportForm.php:107
+msgid "The type of data being imported"
+msgstr "Типът импортирани данни"
 
-#: src/Source/AbstractSource.php:79
-msgid "The source is empty."
-msgstr "Източникът е празен"
+#: src/Form/ImportForm.php:112
+msgid "Mixed resources"
+msgstr "Смесени ресурси"
 
-#: src/Source/AbstractSource.php:85
-msgid "No file to process."
-msgstr "Няма файл за обработка."
+#: src/Form/ImportForm.php:125
+msgid "Automap with simple labels"
+msgstr "Автоматично картографиране с прости етикети"
 
-#: src/Source/AbstractSource.php:92
-msgid "The rows are not all the same number of columns."
-msgstr "Редовете не са с еднакъв брой колони."
-
-#: src/Job/Import.php:16
-msgid "create"
-msgstr "създаване"
-
-#: src/Job/Import.php:17
-msgid "append"
-msgstr "добави"
-
-#: src/Job/Import.php:18
-msgid "revise"
-msgstr "ревизиране"
-
-#: src/Job/Import.php:19
-msgid "update"
-msgstr "актуализиране"
-
-#: src/Job/Import.php:20
-msgid "replace"
-msgstr "заместване"
-
-#: src/Job/Import.php:21
-msgid "delete"
-msgstr "изтриване"
-
-#: src/Job/Import.php:22
-msgid "skip"
-msgstr "пропускане"
-
-#: src/Job/Import.php:149
-msgid "The file seems empty."
-msgstr "Файлът изглежда празен."
-
-#: src/Job/Import.php:158 src/Controller/IndexController.php:114
-msgid "The file is not valid."
-msgstr "Файлът не е валиден."
-
-#: src/Job/Import.php:199
-#, php-format
-msgid "The job \"Import\" was stopped: %d rows processed."
-msgstr "Заданието „Импортиране“ бе спряно: %d  бяха редове обработени."
-
-#: src/Job/Import.php:210
-#, php-format
-msgid "%d empty lines were skipped."
-msgstr "%d празни редове бяха пропуснати."
-
-#: src/Job/Import.php:290 src/Job/Import.php:319
-#, php-format
+#: src/Form/ImportForm.php:126
 msgid ""
-"The following identifiers are not associated with a resource and were "
-"skipped: \"%s\"."
-msgstr "Следните идентификатори не са свързани с ресурс и са пропуснати: \"\"%s."
+"If checked, column headings that match property labels will be mapped "
+"automatically (for example, \"Title\" to dcterms:title)."
+msgstr ""
+"Ако е отметнато, заглавията на колони, които съвпадат с етикетите на "
+"свойствата, ще се картографират автоматично (например „Заглавие“ в dcterms: "
+"заглавие)."
 
-#: src/Job/Import.php:417
-#, php-format
-msgid "The update mode \"%s\" is unsupported for %s currently."
-msgstr "Режимът на актуализация \"%s\" не се поддържа за %s в момента."
-
-#: src/Job/Import.php:451
-#, php-format
-msgid "%d %s were updated (%s): %s."
-msgstr "%d %s бяха актуализирани (%s):.%s"
-
-#: src/Job/Import.php:454
-#, php-format
-msgid "None of the %d %s were updated (%s)."
-msgstr "Нито един от %d %s не е актуализиран (%s)."
-
-#: src/Job/Import.php:487
-#, php-format
-msgid "%d %s were removed: %s."
-msgstr "%d %sбяха премахнати:%s."
-
-#: src/Job/Import.php:505
-#, php-format
-msgid "A media to create is not attached to an item (%s)."
-msgstr "Създаването на медия не е прикрепено към елемента (%s)."
-
-#: src/Job/Import.php:507
-msgid "unknown ingester"
-msgstr "неизвестен ingester"
-
-#: src/Job/Import.php:643
-msgid "A resource type is required to import a resource."
-msgstr "За импортиране на ресурс е необходим тип ресурс."
-
-#: src/Job/Import.php:1094
-msgid "Resource type is empty."
-msgstr "Типа на ресурса е празен"
-
-#: src/Job/Import.php:1099
-#, php-format
-msgid "Resource type \"%s\" is not managed."
-msgstr "Типът ресурс \"%s\" не се управлява."
-
-#: src/Job/Import.php:1119
-msgid "action"
-msgstr "действие"
-
-#: src/Job/Import.php:1126
-#, php-format
-msgid "The action \"%s\" requires a resource identifier property."
-msgstr "Действието \"%s\" изисква свойство на идентификатор на ресурс."
-
-#: src/Job/Import.php:1131
-#, php-format
-msgid "The action \"%s\" is not available for resource type \"%s\" currently."
-msgstr "Действието \"%s\" понастоящем не е налично за типа ресурс %s."
-
-#: src/Job/Import.php:1139
-#, php-format
-msgid "The action \"%s\" for unidentified resources is not managed."
-msgstr "Действието \"%s\" за неидентифицирани ресурси не се управлява."
-
-#: src/Job/Undo.php:22
-#, php-format
-msgid "The job \"Undo\" was stopped: %d/%d resources processed."
-msgstr "Заданието „Отмяна“ беше спряно: %d%d/ бяха ресурси обработени."
+#: src/Form/ImportForm.php:141
+msgid "A note about the purpose or source of this import"
+msgstr "Бележка за целта или източника на този импорт"
 
 #: src/Form/MappingForm.php:87
 msgid ""
@@ -664,124 +545,248 @@ msgstr ""
 "По подразбиране редовете се обработват с 20. В някои случаи задаването на "
 "стойност 1 може да избегне проблеми."
 
-#: src/Form/ImportForm.php:15
-msgid "comma"
-msgstr "запетая"
-
-#: src/Form/ImportForm.php:16
-msgid "semi-colon"
-msgstr "точка и запетая"
-
-#: src/Form/ImportForm.php:17
-msgid "colon"
-msgstr "двоеточие"
-
-#: src/Form/ImportForm.php:18
-msgid "tabulation"
-msgstr "табулация"
-
-#: src/Form/ImportForm.php:19
-msgid "carriage return"
-msgstr "връщане в началото"
-
-#: src/Form/ImportForm.php:20
-msgid "space"
-msgstr "празно разстояние"
-
-#: src/Form/ImportForm.php:21
-msgid "pipe"
-msgstr "pipe"
-
-#: src/Form/ImportForm.php:32
-msgid "double quote"
-msgstr "двойни кавички"
-
-#: src/Form/ImportForm.php:33
-msgid "single quote"
-msgstr "единични кавички"
-
-#: src/Form/ImportForm.php:34
-msgid "hash"
-msgstr "Хеш"
-
-#: src/Form/ImportForm.php:58
-msgid "Spreadsheet (csv, tsv or ods)"
-msgstr "Електронна таблица (csv, tsv или ods)"
-
-#: src/Form/ImportForm.php:59
-msgid ""
-"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
-" formats."
-msgstr ""
-"CSV, TSV или ODS файл за качване. LibreOffice се препоръчва за съвместими "
-"формати."
-
-#: src/Form/ImportForm.php:78
-msgid "CSV column delimiter"
-msgstr "CSV разделител на колона"
-
-#: src/Form/ImportForm.php:79
-msgid ""
-"A single character that will be used to separate columns in the csv file."
-msgstr "Един символ, който ще се използва за отделяне на колони в csv файла."
-
-#: src/Form/ImportForm.php:93
-msgid "CSV column enclosure"
-msgstr "Ограждане на CSV колона"
-
-#: src/Form/ImportForm.php:94
-msgid ""
-"A single character that will be used to separate columns in the csv file. "
-"The enclosure can be omitted when the content does not contain the "
-"delimiter."
-msgstr ""
-"Един символ, който ще се използва за отделяне на колони в csv файла. "
-"Заграждението може да се пропусне, когато съдържанието не съдържа "
-"разделителя."
-
-#: src/Form/ImportForm.php:107
-msgid "The type of data being imported"
-msgstr "Типът импортирани данни"
-
-#: src/Form/ImportForm.php:112
-msgid "Mixed resources"
-msgstr "Смесени ресурси"
-
-#: src/Form/ImportForm.php:125
-msgid "Automap with simple labels"
-msgstr "Автоматично картографиране с прости етикети"
-
-#: src/Form/ImportForm.php:126
-msgid ""
-"If checked, column headings that match property labels will be mapped "
-"automatically (for example, \"Title\" to dcterms:title)."
-msgstr ""
-"Ако е отметнато, заглавията на колони, които съвпадат с етикетите на "
-"свойствата, ще се картографират автоматично (например „Заглавие“ в dcterms: "
-"заглавие)."
-
-#: src/Form/ImportForm.php:141
-msgid "A note about the purpose or source of this import"
-msgstr "Бележка за целта или източника на този импорт"
-
-#: src/Controller/IndexController.php:97
+#: src/Controller/IndexController.php:100
 msgid "The format of the source cannot be detected."
 msgstr "Форматът на източника не може да бъде открит."
 
-#: src/Controller/IndexController.php:121
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "Файлът не е валиден."
+
+#: src/Controller/IndexController.php:125
 msgid "The file has no headers."
 msgstr "Файлът няма заглавки."
 
-#: src/Controller/IndexController.php:164
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/IndexController.php:173
 #, php-format
 msgid "Importing in background (%sjob #%d%s)"
 msgstr "Импортиране във фонов режим (%sзадание #%d%s)"
 
-#: src/Controller/IndexController.php:177
+#: src/Controller/IndexController.php:187
 msgid "Invalid settings."
 msgstr "Невалидни настройки."
 
-#: src/Controller/IndexController.php:193
+#: src/Controller/IndexController.php:203
 #, php-format
 msgid "Undo in progress in the following jobs: %s"
 msgstr "Отмяна в ход в следните работни места: %s"
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "Данни за комплект от елементи"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "Данни за ресурсите"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "\"%s\" не е валиден тип ресурс."
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr "\"%s\" (%s) не е валиден набор от елементи."
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr "Идентификатор на елемента се изисква за да започне действието \"%s\"."
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr "„%s“ (%s) не е валиден идентификатор на елемента."
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "„%s“ (%s) не е валиден идентификатор на ресурса."
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "\"%s\" не е валидно име на шаблон за ресурс."
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr ""
+"\"%s\" не е валиден клас за ресурс. Ресурсните класове трябва да са клас, "
+"намиращ се на страницата Речници."
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "\"%s\" не е валиден потребителски имейл адрес."
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr "Медийни данни"
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr ""
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "Данни за елементите"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "Информация за потребителя"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr "Източникът е неопределен."
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "Източникът е празен"
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "Няма файл за обработка."
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr "Редовете не са с еднакъв брой колони."
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "Файлът не е кодиран в UTF-8."
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr ""
+"За да се обработи импортирането на %s файл, се изискват php разширенията "
+"\"zip\" и \"xml\"."
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "създаване"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr "добави"
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "ревизиране"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "актуализиране"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "заместване"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "изтриване"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "пропускане"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "Файлът изглежда празен."
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr "Заданието „Импортиране“ бе спряно: %d  бяха редове обработени."
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d празни редове бяха пропуснати."
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr "Следните идентификатори не са свързани с ресурс и са пропуснати: \"\"%s."
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr "Режимът на актуализация \"%s\" не се поддържа за %s в момента."
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr "%d %s бяха актуализирани (%s):.%s"
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr "Нито един от %d %s не е актуализиран (%s)."
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d %sбяха премахнати:%s."
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr "Създаването на медия не е прикрепено към елемента (%s)."
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr "неизвестен ingester"
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr "За импортиране на ресурс е необходим тип ресурс."
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "Типа на ресурса е празен"
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr "Типът ресурс \"%s\" не се управлява."
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "действие"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr "Действието \"%s\" изисква свойство на идентификатор на ресурс."
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr "Действието \"%s\" понастоящем не е налично за типа ресурс %s."
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr "Действието \"%s\" за неидентифицирани ресурси не се управлява."
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
+msgstr "Заданието „Отмяна“ беше спряно: %d%d/ бяха ресурси обработени."

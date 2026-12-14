@@ -6,15 +6,16 @@
 # Translators:
 # Angela-Marina Batarelo <angela-marina.batarelo@ericsson.com>, 2021
 # Josip Ilic <josip.ilic@ericsson.com>, 2021
+# John Flatness <john@omeka.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-25 15:33-0500\n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
-"Last-Translator: Josip Ilic <josip.ilic@ericsson.com>, 2021\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
 "Language-Team: Croatian (https://app.transifex.com/omeka/teams/14184/hr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,8 +28,8 @@ msgid "Add mapping: "
 msgstr "Dodaj mapiranje:"
 
 #: view/common/options-sidebar.phtml:4
-msgid "Batch edit column options:"
-msgstr "Opcije skupnog uređivanja stupaca:"
+msgid "Batch edit column options"
+msgstr "Opcije skupnog uređivanja stupaca"
 
 #: view/common/options-sidebar.phtml:5
 msgid "Column options:"
@@ -268,226 +269,103 @@ msgstr "Vidljivost javna / privatna"
 msgid "Users info"
 msgstr "Informacije o korisnicima"
 
-#: src/Mapping/ItemSetMapping.php:8
-msgid "Item set data"
-msgstr "Podaci o setu predmeta"
+#: src/Form/ImportForm.php:15
+msgid "comma"
+msgstr "zarez"
 
-#: src/Mapping/UserMapping.php:8
-msgid "User info"
-msgstr "Informacije o korisniku"
+#: src/Form/ImportForm.php:16
+msgid "semi-colon"
+msgstr "točka i zarez"
 
-#: src/Mapping/ItemMapping.php:8
-msgid "Item data"
-msgstr "Podaci o predmetu"
+#: src/Form/ImportForm.php:17
+msgid "colon"
+msgstr "dvotočka"
 
-#: src/Mapping/ResourceMapping.php:9
-msgid "Resource data"
-msgstr "Podaci resursa"
+#: src/Form/ImportForm.php:18
+msgid "tabulation"
+msgstr "tabeliranje"
 
-#: src/Mapping/ResourceMapping.php:64
-#, php-format
-msgid "\"%s\" is not a valid resource type."
-msgstr "\"%s\" nije ispravna vrsta resursa."
+#: src/Form/ImportForm.php:19
+msgid "carriage return"
+msgstr "povrat prtljage"
 
-#: src/Mapping/PropertyMapping.php:133
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource."
-msgstr ""
+#: src/Form/ImportForm.php:20
+msgid "space"
+msgstr "razmak"
 
-#: src/Mapping/AbstractResourceMapping.php:240
-#, php-format
-msgid "\"%s\" (%s) is not a valid item set."
-msgstr "\"%s\" (%s) nije ispravan set predmeta."
+#: src/Form/ImportForm.php:21
+msgid "pipe"
+msgstr "okomita crta"
 
-#: src/Mapping/AbstractResourceMapping.php:262
-#, php-format
-msgid "An item identifier is required to process action \"%s\"."
-msgstr "Identifikator predmeta je potreban za obrađivanje akcije \"%s\"."
+#: src/Form/ImportForm.php:32
+msgid "double quote"
+msgstr "dvostruki navodnik"
 
-#: src/Mapping/AbstractResourceMapping.php:275
-#, php-format
-msgid "\"%s\" (%s) is not a valid item identifier."
-msgstr "\"%s\" (%s) nije ispravan identifikator predmeta."
+#: src/Form/ImportForm.php:33
+msgid "single quote"
+msgstr "jednostruki navodnik"
 
-#: src/Mapping/AbstractResourceMapping.php:289
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource identifier."
-msgstr "\"%s\" (%s) nije ispravan identifikator resursa."
+#: src/Form/ImportForm.php:34
+msgid "hash"
+msgstr "hash"
 
-#: src/Mapping/AbstractResourceMapping.php:303
-#: src/Mapping/AbstractResourceMapping.php:310
-#, php-format
-msgid "\"%s\" is not a valid Resource Template name."
-msgstr "\"%s\" nije ispravano ime za Predložak Resursa"
+#: src/Form/ImportForm.php:58
+msgid "Spreadsheet (csv, tsv or ods)"
+msgstr "Proračunska tablica (csv, tsv, ili ods)"
 
-#: src/Mapping/AbstractResourceMapping.php:323
-#: src/Mapping/AbstractResourceMapping.php:332
-#, php-format
+#: src/Form/ImportForm.php:59
 msgid ""
-"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
-" on the Vocabularies page."
+"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
+" formats."
 msgstr ""
-"\"%s\" nije ispravna klasa resursa. Klase Resursa moraju biti Klasa "
-"pronađena na stranici Vokabulara. "
+"CSV, TSV ili ODS datoteka za prijenos. LibreOffice preporučuje se za "
+"kompatibilne formate."
 
-#: src/Mapping/AbstractResourceMapping.php:346
-#: src/Mapping/AbstractResourceMapping.php:353
-#, php-format
-msgid "\"%s\" is not a valid user email address."
-msgstr "\"%s\" nije ispravna e-mail adresa korisnika."
+#: src/Form/ImportForm.php:78
+msgid "CSV column delimiter"
+msgstr "CSV graničnik stupca"
 
-#: src/Mapping/MediaMapping.php:8
-msgid "Media data"
-msgstr "Podaci o mediju"
-
-#: src/Source/CsvFile.php:84
-msgid "File is not UTF-8 encoded."
-msgstr "Datoteka nije kodirana po UTF-8 standardu."
-
-#: src/Source/AbstractSpreadsheet.php:34
-#, php-format
+#: src/Form/ImportForm.php:79
 msgid ""
-"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
-"required."
-msgstr ""
-"Za obrađivanje uvoza %s datoteke, potrebni su php nastavaci \"zip\" i "
-"\"xml\"."
+"A single character that will be used to separate columns in the csv file."
+msgstr "Jedan znak koji će se koristiti za odvajanje stupaca u csv datoteci"
 
-#: src/Source/AbstractSource.php:74
-msgid "The source is undefined."
-msgstr "Izvor ne neindentificiran."
+#: src/Form/ImportForm.php:93
+msgid "CSV column enclosure"
+msgstr "Završetak CSV stupca"
 
-#: src/Source/AbstractSource.php:79
-msgid "The source is empty."
-msgstr "Izvor je prazan."
-
-#: src/Source/AbstractSource.php:85
-msgid "No file to process."
-msgstr "Nema datoteke za obrađivanje."
-
-#: src/Source/AbstractSource.php:92
-msgid "The rows are not all the same number of columns."
-msgstr "Svi redovi ne sadrže jednak broj stupaca."
-
-#: src/Job/Import.php:16
-msgid "create"
-msgstr "stvori"
-
-#: src/Job/Import.php:17
-msgid "append"
-msgstr "dodaj"
-
-#: src/Job/Import.php:18
-msgid "revise"
-msgstr "revidiraj"
-
-#: src/Job/Import.php:19
-msgid "update"
-msgstr "ažuriraj"
-
-#: src/Job/Import.php:20
-msgid "replace"
-msgstr "zamijeni"
-
-#: src/Job/Import.php:21
-msgid "delete"
-msgstr "izbriši"
-
-#: src/Job/Import.php:22
-msgid "skip"
-msgstr "preskoći"
-
-#: src/Job/Import.php:149
-msgid "The file seems empty."
-msgstr "Čini se da je ova datoteka prazna."
-
-#: src/Job/Import.php:158 src/Controller/IndexController.php:114
-msgid "The file is not valid."
-msgstr "Ova datoteka je neispravna."
-
-#: src/Job/Import.php:199
-#, php-format
-msgid "The job \"Import\" was stopped: %d rows processed."
-msgstr "Posao \"Uvedi\" je zaustavljen: Obrađeno %d redova."
-
-#: src/Job/Import.php:210
-#, php-format
-msgid "%d empty lines were skipped."
-msgstr "%d praznih redaka je preskoćeno."
-
-#: src/Job/Import.php:290 src/Job/Import.php:319
-#, php-format
+#: src/Form/ImportForm.php:94
 msgid ""
-"The following identifiers are not associated with a resource and were "
-"skipped: \"%s\"."
+"A single character that will be used to separate columns in the csv file. "
+"The enclosure can be omitted when the content does not contain the "
+"delimiter."
 msgstr ""
-"Sljedeći identifikatori nisu povezane s resursom te su preskoćeni: \"%s\"."
+"Jedan znak koji će se koristiti za odvajanje stupaca u csv datoteci. Prilog "
+"se može izostaviti kada sadržaj ne sadrži graničnik."
 
-#: src/Job/Import.php:417
-#, php-format
-msgid "The update mode \"%s\" is unsupported for %s currently."
-msgstr "Mod ažuriranja \"%s\" nije trenutno podržan za %s."
+#: src/Form/ImportForm.php:107
+msgid "The type of data being imported"
+msgstr "Vrsta podataka koji se uvoze."
 
-#: src/Job/Import.php:451
-#, php-format
-msgid "%d %s were updated (%s): %s."
-msgstr "%d %s su ažurirani (%s): %s."
+#: src/Form/ImportForm.php:112
+msgid "Mixed resources"
+msgstr "Mješoviti resursi"
 
-#: src/Job/Import.php:454
-#, php-format
-msgid "None of the %d %s were updated (%s)."
-msgstr "Niti jedan of %d %s nije ažuriran (%s)."
+#: src/Form/ImportForm.php:125
+msgid "Automap with simple labels"
+msgstr "Automatski mapiraj s jednostavnim oznakama"
 
-#: src/Job/Import.php:487
-#, php-format
-msgid "%d %s were removed: %s."
-msgstr "%d %s su uklonjeni: %s."
+#: src/Form/ImportForm.php:126
+msgid ""
+"If checked, column headings that match property labels will be mapped "
+"automatically (for example, \"Title\" to dcterms:title)."
+msgstr ""
+"Ako je označeno, zaglavlja stupaca koji odgovaraju oznakama svojstva će biti"
+" automatski mapirana (na primjer, \"Naslov\" na dcterms:title)"
 
-#: src/Job/Import.php:505
-#, php-format
-msgid "A media to create is not attached to an item (%s)."
-msgstr "Medij za stvoriti nije priložen uz predmet (%s)."
-
-#: src/Job/Import.php:507
-msgid "unknown ingester"
-msgstr "nepoznati ingester"
-
-#: src/Job/Import.php:643
-msgid "A resource type is required to import a resource."
-msgstr "Vrsta resursa je potrebna za uvoz resursa."
-
-#: src/Job/Import.php:1094
-msgid "Resource type is empty."
-msgstr "Vrsta resursa je prazna."
-
-#: src/Job/Import.php:1099
-#, php-format
-msgid "Resource type \"%s\" is not managed."
-msgstr "Vrstom resursa \"%s\" se ne upravlja."
-
-#: src/Job/Import.php:1119
-msgid "action"
-msgstr "akcija"
-
-#: src/Job/Import.php:1126
-#, php-format
-msgid "The action \"%s\" requires a resource identifier property."
-msgstr "Akcija \"%s\" zahtijeva svojstvo identifikatora resursa. "
-
-#: src/Job/Import.php:1131
-#, php-format
-msgid "The action \"%s\" is not available for resource type \"%s\" currently."
-msgstr "Akcija \"%s\" nije trenutno dostupna za vrstu resursa \"%s\"."
-
-#: src/Job/Import.php:1139
-#, php-format
-msgid "The action \"%s\" for unidentified resources is not managed."
-msgstr "Akcijom \"%s\" za neidentificirane resurse se ne upravlja."
-
-#: src/Job/Undo.php:22
-#, php-format
-msgid "The job \"Undo\" was stopped: %d/%d resources processed."
-msgstr "Posao \"Poništi\" je zaustavljen: Obrađeno %d/%d resursa"
+#: src/Form/ImportForm.php:141
+msgid "A note about the purpose or source of this import"
+msgstr "Bilješka o svrsi ili izvoru ovog uvoza."
 
 #: src/Form/MappingForm.php:87
 msgid ""
@@ -662,122 +540,249 @@ msgstr ""
 "Prema zadanim postavkama, obrađuje se po 20 redova. U nekim slučajevima, "
 "postavljanje vrijednosti na 1 može izbjeći probleme."
 
-#: src/Form/ImportForm.php:15
-msgid "comma"
-msgstr "zarez"
-
-#: src/Form/ImportForm.php:16
-msgid "semi-colon"
-msgstr "točka i zarez"
-
-#: src/Form/ImportForm.php:17
-msgid "colon"
-msgstr "dvotočka"
-
-#: src/Form/ImportForm.php:18
-msgid "tabulation"
-msgstr "tabeliranje"
-
-#: src/Form/ImportForm.php:19
-msgid "carriage return"
-msgstr "povrat prtljage"
-
-#: src/Form/ImportForm.php:20
-msgid "space"
-msgstr "razmak"
-
-#: src/Form/ImportForm.php:21
-msgid "pipe"
-msgstr "okomita crta"
-
-#: src/Form/ImportForm.php:32
-msgid "double quote"
-msgstr "dvostruki navodnik"
-
-#: src/Form/ImportForm.php:33
-msgid "single quote"
-msgstr "jednostruki navodnik"
-
-#: src/Form/ImportForm.php:34
-msgid "hash"
-msgstr "hash"
-
-#: src/Form/ImportForm.php:58
-msgid "Spreadsheet (csv, tsv or ods)"
-msgstr "Proračunska tablica (csv, tsv, ili ods)"
-
-#: src/Form/ImportForm.php:59
-msgid ""
-"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
-" formats."
-msgstr ""
-"CSV, TSV ili ODS datoteka za prijenos. LibreOffice preporučuje se za "
-"kompatibilne formate."
-
-#: src/Form/ImportForm.php:78
-msgid "CSV column delimiter"
-msgstr "CSV graničnik stupca"
-
-#: src/Form/ImportForm.php:79
-msgid ""
-"A single character that will be used to separate columns in the csv file."
-msgstr "Jedan znak koji će se koristiti za odvajanje stupaca u csv datoteci"
-
-#: src/Form/ImportForm.php:93
-msgid "CSV column enclosure"
-msgstr "Završetak CSV stupca"
-
-#: src/Form/ImportForm.php:94
-msgid ""
-"A single character that will be used to separate columns in the csv file. "
-"The enclosure can be omitted when the content does not contain the "
-"delimiter."
-msgstr ""
-"Jedan znak koji će se koristiti za odvajanje stupaca u csv datoteci. Prilog "
-"se može izostaviti kada sadržaj ne sadrži graničnik."
-
-#: src/Form/ImportForm.php:107
-msgid "The type of data being imported"
-msgstr "Vrsta podataka koji se uvoze."
-
-#: src/Form/ImportForm.php:112
-msgid "Mixed resources"
-msgstr "Mješoviti resursi"
-
-#: src/Form/ImportForm.php:125
-msgid "Automap with simple labels"
-msgstr "Automatski mapiraj s jednostavnim oznakama"
-
-#: src/Form/ImportForm.php:126
-msgid ""
-"If checked, column headings that match property labels will be mapped "
-"automatically (for example, \"Title\" to dcterms:title)."
-msgstr ""
-"Ako je označeno, zaglavlja stupaca koji odgovaraju oznakama svojstva će biti"
-" automatski mapirana (na primjer, \"Naslov\" na dcterms:title)"
-
-#: src/Form/ImportForm.php:141
-msgid "A note about the purpose or source of this import"
-msgstr "Bilješka o svrsi ili izvoru ovog uvoza."
-
-#: src/Controller/IndexController.php:97
+#: src/Controller/IndexController.php:100
 msgid "The format of the source cannot be detected."
 msgstr "Format izvora se ne može otkriti."
 
-#: src/Controller/IndexController.php:121
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "Ova datoteka je neispravna."
+
+#: src/Controller/IndexController.php:125
 msgid "The file has no headers."
 msgstr "Datoteka nema zaglavlja."
 
-#: src/Controller/IndexController.php:164
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/IndexController.php:173
 #, php-format
 msgid "Importing in background (%sjob #%d%s)"
 msgstr "Uvoženje u pozadini (%s posao #%d%s)"
 
-#: src/Controller/IndexController.php:177
+#: src/Controller/IndexController.php:187
 msgid "Invalid settings."
 msgstr "Neispravne postavke."
 
-#: src/Controller/IndexController.php:193
+#: src/Controller/IndexController.php:203
 #, php-format
 msgid "Undo in progress in the following jobs: %s"
 msgstr "Poništavanje u tijeku u sljedećim poslovima: %s"
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "Podaci o setu predmeta"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "Podaci resursa"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "\"%s\" nije ispravna vrsta resursa."
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr "\"%s\" (%s) nije ispravan set predmeta."
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr "Identifikator predmeta je potreban za obrađivanje akcije \"%s\"."
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr "\"%s\" (%s) nije ispravan identifikator predmeta."
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "\"%s\" (%s) nije ispravan identifikator resursa."
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "\"%s\" nije ispravano ime za Predložak Resursa"
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr ""
+"\"%s\" nije ispravna klasa resursa. Klase Resursa moraju biti Klasa "
+"pronađena na stranici Vokabulara. "
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "\"%s\" nije ispravna e-mail adresa korisnika."
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr "Podaci o mediju"
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr ""
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "Podaci o predmetu"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "Informacije o korisniku"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr "Izvor ne neindentificiran."
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "Izvor je prazan."
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "Nema datoteke za obrađivanje."
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr "Svi redovi ne sadrže jednak broj stupaca."
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "Datoteka nije kodirana po UTF-8 standardu."
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr ""
+"Za obrađivanje uvoza %s datoteke, potrebni su php nastavaci \"zip\" i "
+"\"xml\"."
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "stvori"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr "dodaj"
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "revidiraj"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "ažuriraj"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "zamijeni"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "izbriši"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "preskoći"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "Čini se da je ova datoteka prazna."
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr "Posao \"Uvedi\" je zaustavljen: Obrađeno %d redova."
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d praznih redaka je preskoćeno."
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr ""
+"Sljedeći identifikatori nisu povezane s resursom te su preskoćeni: \"%s\"."
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr "Mod ažuriranja \"%s\" nije trenutno podržan za %s."
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr "%d %s su ažurirani (%s): %s."
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr "Niti jedan of %d %s nije ažuriran (%s)."
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d %s su uklonjeni: %s."
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr "Medij za stvoriti nije priložen uz predmet (%s)."
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr "nepoznati ingester"
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr "Vrsta resursa je potrebna za uvoz resursa."
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "Vrsta resursa je prazna."
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr "Vrstom resursa \"%s\" se ne upravlja."
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "akcija"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr "Akcija \"%s\" zahtijeva svojstvo identifikatora resursa. "
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr "Akcija \"%s\" nije trenutno dostupna za vrstu resursa \"%s\"."
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr "Akcijom \"%s\" za neidentificirane resurse se ne upravlja."
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
+msgstr "Posao \"Poništi\" je zaustavljen: Obrađeno %d/%d resursa"

@@ -4,17 +4,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Rivo Zängov <eraser@eraser.ee>, 2021
 # Moon Ika, 2023
+# Rivo Zängov <eraser@eraser.ee>, 2025
+# John Flatness <john@omeka.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-25 15:33-0500\n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
-"Last-Translator: Moon Ika, 2023\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
 "Language-Team: Estonian (https://app.transifex.com/omeka/teams/14184/et/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,8 +28,8 @@ msgid "Add mapping: "
 msgstr "Lisa seostamine:"
 
 #: view/common/options-sidebar.phtml:4
-msgid "Batch edit column options:"
-msgstr "Veeru hulgimuutmise valikud:"
+msgid "Batch edit column options"
+msgstr "Veeru hulgimuutmise valikud"
 
 #: view/common/options-sidebar.phtml:5
 msgid "Column options:"
@@ -54,7 +55,7 @@ msgstr "See kirjutab üle importimise põhiseadete keele seaded."
 
 #: view/common/options-sidebar.phtml:35
 msgid "Data type"
-msgstr ""
+msgstr "Andmete liik"
 
 #: view/common/options-sidebar.phtml:47
 msgid "Resource identifier property"
@@ -75,11 +76,11 @@ msgstr "CSV import"
 
 #: view/csv-import/index/map.phtml:9
 msgid "items"
-msgstr ""
+msgstr "ühikut"
 
 #: view/csv-import/index/map.phtml:10
 msgid "item sets"
-msgstr ""
+msgstr "ühikute kogumid"
 
 #: view/csv-import/index/map.phtml:12
 msgid "mixed resources"
@@ -149,7 +150,7 @@ msgstr "Eemalda seostamine"
 
 #: view/csv-import/index/map.phtml:107
 msgid "Data type:"
-msgstr ""
+msgstr "Andmete liik:"
 
 #: view/csv-import/index/map.phtml:112
 msgid "Multivalue"
@@ -165,7 +166,7 @@ msgstr "Privaatsed väärtused"
 
 #: view/csv-import/index/map.phtml:125
 msgid "Resource identifier property:"
-msgstr ""
+msgstr "Ressursi identifikaatori omadus:"
 
 #: view/csv-import/index/past-imports.phtml:7
 msgid "Past Imports"
@@ -265,221 +266,97 @@ msgstr "Avalikult nähtav/privaatne"
 msgid "Users info"
 msgstr "Kasutajate info"
 
-#: src/Mapping/ItemSetMapping.php:8
-msgid "Item set data"
-msgstr "Ühikute kogumi andmed"
+#: src/Form/ImportForm.php:15
+msgid "comma"
+msgstr "koma"
 
-#: src/Mapping/UserMapping.php:8
-msgid "User info"
-msgstr "Kasutaja info"
+#: src/Form/ImportForm.php:16
+msgid "semi-colon"
+msgstr "semikoolon"
 
-#: src/Mapping/ItemMapping.php:8
-msgid "Item data"
-msgstr "Ühiku andmed"
+#: src/Form/ImportForm.php:17
+msgid "colon"
+msgstr "koolon"
 
-#: src/Mapping/ResourceMapping.php:9
-msgid "Resource data"
-msgstr "Ressursi andmed"
+#: src/Form/ImportForm.php:18
+msgid "tabulation"
+msgstr "tabeldus"
 
-#: src/Mapping/ResourceMapping.php:64
-#, php-format
-msgid "\"%s\" is not a valid resource type."
-msgstr "\"%s\" pole korrektne ressursi liik."
+#: src/Form/ImportForm.php:19
+msgid "carriage return"
+msgstr "reavahetus"
 
-#: src/Mapping/PropertyMapping.php:133
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource."
-msgstr ""
+#: src/Form/ImportForm.php:20
+msgid "space"
+msgstr "tühik"
 
-#: src/Mapping/AbstractResourceMapping.php:240
-#, php-format
-msgid "\"%s\" (%s) is not a valid item set."
-msgstr ""
+#: src/Form/ImportForm.php:21
+msgid "pipe"
+msgstr "püstkriips"
 
-#: src/Mapping/AbstractResourceMapping.php:262
-#, php-format
-msgid "An item identifier is required to process action \"%s\"."
-msgstr ""
+#: src/Form/ImportForm.php:32
+msgid "double quote"
+msgstr "kahekordne jutumärk"
 
-#: src/Mapping/AbstractResourceMapping.php:275
-#, php-format
-msgid "\"%s\" (%s) is not a valid item identifier."
-msgstr "\"%s\" (%s) pole korrektne ühiku identifikaator."
+#: src/Form/ImportForm.php:33
+msgid "single quote"
+msgstr "ühekordne jutumärk"
 
-#: src/Mapping/AbstractResourceMapping.php:289
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource identifier."
-msgstr "\"%s\" (%s) pole korrektne ressursi identifikaator."
+#: src/Form/ImportForm.php:34
+msgid "hash"
+msgstr "trellid"
 
-#: src/Mapping/AbstractResourceMapping.php:303
-#: src/Mapping/AbstractResourceMapping.php:310
-#, php-format
-msgid "\"%s\" is not a valid Resource Template name."
-msgstr "\"%s\" pole korrektne ressursi malli nimi."
+#: src/Form/ImportForm.php:58
+msgid "Spreadsheet (csv, tsv or ods)"
+msgstr "Tööleht (csv, tsv või ods)"
 
-#: src/Mapping/AbstractResourceMapping.php:323
-#: src/Mapping/AbstractResourceMapping.php:332
-#, php-format
+#: src/Form/ImportForm.php:59
 msgid ""
-"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
-" on the Vocabularies page."
+"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
+" formats."
 msgstr ""
 
-#: src/Mapping/AbstractResourceMapping.php:346
-#: src/Mapping/AbstractResourceMapping.php:353
-#, php-format
-msgid "\"%s\" is not a valid user email address."
-msgstr "\"%s\" pole korrektne e-posti aadress."
+#: src/Form/ImportForm.php:78
+msgid "CSV column delimiter"
+msgstr "CSV veeru eraldaja"
 
-#: src/Mapping/MediaMapping.php:8
-msgid "Media data"
-msgstr "Meedia andmed"
-
-#: src/Source/CsvFile.php:84
-msgid "File is not UTF-8 encoded."
-msgstr "Fail ei ole UTF-8 kodeeringus."
-
-#: src/Source/AbstractSpreadsheet.php:34
-#, php-format
+#: src/Form/ImportForm.php:79
 msgid ""
-"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
-"required."
+"A single character that will be used to separate columns in the csv file."
 msgstr ""
 
-#: src/Source/AbstractSource.php:74
-msgid "The source is undefined."
-msgstr "Allikas on määratamata."
+#: src/Form/ImportForm.php:93
+msgid "CSV column enclosure"
+msgstr "CSV veeru tekstitäpsusti"
 
-#: src/Source/AbstractSource.php:79
-msgid "The source is empty."
-msgstr "Allikas on tühi."
-
-#: src/Source/AbstractSource.php:85
-msgid "No file to process."
-msgstr "Pole faili, mida töödelda."
-
-#: src/Source/AbstractSource.php:92
-msgid "The rows are not all the same number of columns."
-msgstr ""
-
-#: src/Job/Import.php:16
-msgid "create"
-msgstr "loo"
-
-#: src/Job/Import.php:17
-msgid "append"
-msgstr ""
-
-#: src/Job/Import.php:18
-msgid "revise"
-msgstr "vaata üle"
-
-#: src/Job/Import.php:19
-msgid "update"
-msgstr "uuenda"
-
-#: src/Job/Import.php:20
-msgid "replace"
-msgstr "asenda"
-
-#: src/Job/Import.php:21
-msgid "delete"
-msgstr "kustuta"
-
-#: src/Job/Import.php:22
-msgid "skip"
-msgstr "jäta vahele"
-
-#: src/Job/Import.php:149
-msgid "The file seems empty."
-msgstr "Fail paistab olevat tühi."
-
-#: src/Job/Import.php:158 src/Controller/IndexController.php:114
-msgid "The file is not valid."
-msgstr "See pole korrektne fail."
-
-#: src/Job/Import.php:199
-#, php-format
-msgid "The job \"Import\" was stopped: %d rows processed."
-msgstr ""
-
-#: src/Job/Import.php:210
-#, php-format
-msgid "%d empty lines were skipped."
-msgstr "%d tühja rida jäeti vahele."
-
-#: src/Job/Import.php:290 src/Job/Import.php:319
-#, php-format
+#: src/Form/ImportForm.php:94
 msgid ""
-"The following identifiers are not associated with a resource and were "
-"skipped: \"%s\"."
+"A single character that will be used to separate columns in the csv file. "
+"The enclosure can be omitted when the content does not contain the "
+"delimiter."
 msgstr ""
 
-#: src/Job/Import.php:417
-#, php-format
-msgid "The update mode \"%s\" is unsupported for %s currently."
+#: src/Form/ImportForm.php:107
+msgid "The type of data being imported"
+msgstr "Mis liiki andmeid imporditakse"
+
+#: src/Form/ImportForm.php:112
+msgid "Mixed resources"
+msgstr "Segatud ressursid"
+
+#: src/Form/ImportForm.php:125
+msgid "Automap with simple labels"
+msgstr "Seosta automaatselt lihtsiltidega"
+
+#: src/Form/ImportForm.php:126
+msgid ""
+"If checked, column headings that match property labels will be mapped "
+"automatically (for example, \"Title\" to dcterms:title)."
 msgstr ""
 
-#: src/Job/Import.php:451
-#, php-format
-msgid "%d %s were updated (%s): %s."
-msgstr ""
-
-#: src/Job/Import.php:454
-#, php-format
-msgid "None of the %d %s were updated (%s)."
-msgstr ""
-
-#: src/Job/Import.php:487
-#, php-format
-msgid "%d %s were removed: %s."
-msgstr ""
-
-#: src/Job/Import.php:505
-#, php-format
-msgid "A media to create is not attached to an item (%s)."
-msgstr ""
-
-#: src/Job/Import.php:507
-msgid "unknown ingester"
-msgstr "tundmatu täisarv"
-
-#: src/Job/Import.php:643
-msgid "A resource type is required to import a resource."
-msgstr ""
-
-#: src/Job/Import.php:1094
-msgid "Resource type is empty."
-msgstr "Ressursi liik on tühi."
-
-#: src/Job/Import.php:1099
-#, php-format
-msgid "Resource type \"%s\" is not managed."
-msgstr ""
-
-#: src/Job/Import.php:1119
-msgid "action"
-msgstr "toiming"
-
-#: src/Job/Import.php:1126
-#, php-format
-msgid "The action \"%s\" requires a resource identifier property."
-msgstr ""
-
-#: src/Job/Import.php:1131
-#, php-format
-msgid "The action \"%s\" is not available for resource type \"%s\" currently."
-msgstr ""
-
-#: src/Job/Import.php:1139
-#, php-format
-msgid "The action \"%s\" for unidentified resources is not managed."
-msgstr ""
-
-#: src/Job/Undo.php:22
-#, php-format
-msgid "The job \"Undo\" was stopped: %d/%d resources processed."
-msgstr ""
+#: src/Form/ImportForm.php:141
+msgid "A note about the purpose or source of this import"
+msgstr "Märkus selle importimise eesmärgi või allika kohta"
 
 #: src/Form/MappingForm.php:87
 msgid ""
@@ -631,116 +508,244 @@ msgid ""
 " avoid issues."
 msgstr ""
 
-#: src/Form/ImportForm.php:15
-msgid "comma"
-msgstr "koma"
-
-#: src/Form/ImportForm.php:16
-msgid "semi-colon"
-msgstr "semikoolon"
-
-#: src/Form/ImportForm.php:17
-msgid "colon"
-msgstr "koolon"
-
-#: src/Form/ImportForm.php:18
-msgid "tabulation"
-msgstr "tabeldus"
-
-#: src/Form/ImportForm.php:19
-msgid "carriage return"
-msgstr "reavahetus"
-
-#: src/Form/ImportForm.php:20
-msgid "space"
-msgstr "tühik"
-
-#: src/Form/ImportForm.php:21
-msgid "pipe"
-msgstr "püstkriips"
-
-#: src/Form/ImportForm.php:32
-msgid "double quote"
-msgstr "kahekordne jutumärk"
-
-#: src/Form/ImportForm.php:33
-msgid "single quote"
-msgstr "ühekordne jutumärk"
-
-#: src/Form/ImportForm.php:34
-msgid "hash"
-msgstr "trellid"
-
-#: src/Form/ImportForm.php:58
-msgid "Spreadsheet (csv, tsv or ods)"
-msgstr "Tööleht (csv, tsv või ods)"
-
-#: src/Form/ImportForm.php:59
-msgid ""
-"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
-" formats."
-msgstr ""
-
-#: src/Form/ImportForm.php:78
-msgid "CSV column delimiter"
-msgstr "CSV veeru eraldaja"
-
-#: src/Form/ImportForm.php:79
-msgid ""
-"A single character that will be used to separate columns in the csv file."
-msgstr ""
-
-#: src/Form/ImportForm.php:93
-msgid "CSV column enclosure"
-msgstr "CSV veeru tekstitäpsusti"
-
-#: src/Form/ImportForm.php:94
-msgid ""
-"A single character that will be used to separate columns in the csv file. "
-"The enclosure can be omitted when the content does not contain the "
-"delimiter."
-msgstr ""
-
-#: src/Form/ImportForm.php:107
-msgid "The type of data being imported"
-msgstr "Mis liiki andmeid imporditakse"
-
-#: src/Form/ImportForm.php:112
-msgid "Mixed resources"
-msgstr "Segatud ressursid"
-
-#: src/Form/ImportForm.php:125
-msgid "Automap with simple labels"
-msgstr "Seosta automaatselt lihtsiltidega"
-
-#: src/Form/ImportForm.php:126
-msgid ""
-"If checked, column headings that match property labels will be mapped "
-"automatically (for example, \"Title\" to dcterms:title)."
-msgstr ""
-
-#: src/Form/ImportForm.php:141
-msgid "A note about the purpose or source of this import"
-msgstr "Märkus selle importimise eesmärgi või allika kohta"
-
-#: src/Controller/IndexController.php:97
+#: src/Controller/IndexController.php:100
 msgid "The format of the source cannot be detected."
 msgstr "Allika vormingut pole võimalik tuvastada."
 
-#: src/Controller/IndexController.php:121
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "See pole korrektne fail."
+
+#: src/Controller/IndexController.php:125
 msgid "The file has no headers."
 msgstr "Failil pole päiseid."
 
-#: src/Controller/IndexController.php:164
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/IndexController.php:173
 #, php-format
 msgid "Importing in background (%sjob #%d%s)"
 msgstr "Taustal importimine (%stöö nr.%d%s)"
 
-#: src/Controller/IndexController.php:177
+#: src/Controller/IndexController.php:187
 msgid "Invalid settings."
 msgstr "Vigased seaded."
 
-#: src/Controller/IndexController.php:193
+#: src/Controller/IndexController.php:203
 #, php-format
 msgid "Undo in progress in the following jobs: %s"
+msgstr ""
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "Ühikute kogumi andmed"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "Ressursi andmed"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "\"%s\" pole korrektne ressursi liik."
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr ""
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr ""
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr "\"%s\" (%s) pole korrektne ühiku identifikaator."
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "\"%s\" (%s) pole korrektne ressursi identifikaator."
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "\"%s\" pole korrektne ressursi malli nimi."
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr ""
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "\"%s\" pole korrektne e-posti aadress."
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr "Meedia andmed"
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr ""
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "Ühiku andmed"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "Kasutaja info"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr "Allikas on määratamata."
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "Allikas on tühi."
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "Pole faili, mida töödelda."
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr ""
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "Fail ei ole UTF-8 kodeeringus."
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr ""
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "loo"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr ""
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "vaata üle"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "uuenda"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "asenda"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "kustuta"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "jäta vahele"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "Fail paistab olevat tühi."
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr ""
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d tühja rida jäeti vahele."
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr ""
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr ""
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr ""
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr ""
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d %s eemaldati: %s."
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr ""
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr "tundmatu täisarv"
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr ""
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "Ressursi liik on tühi."
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr ""
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "toiming"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr ""
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr ""
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr ""
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
 msgstr ""

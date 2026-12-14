@@ -6,15 +6,17 @@
 # Translators:
 # Vincent, 2024
 # E R, 2024
+# Ik Jij, 2026
+# John Flatness <john@omeka.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-25 15:33-0500\n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
-"Last-Translator: E R, 2024\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
 "Language-Team: Dutch (Netherlands) (https://app.transifex.com/omeka/teams/14184/nl_NL/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,8 +29,8 @@ msgid "Add mapping: "
 msgstr "Mapping toevoegen:"
 
 #: view/common/options-sidebar.phtml:4
-msgid "Batch edit column options:"
-msgstr "Kolomopties in bulk bewerken:"
+msgid "Batch edit column options"
+msgstr "Kolomopties in bulk bewerken"
 
 #: view/common/options-sidebar.phtml:5
 msgid "Column options:"
@@ -53,14 +55,16 @@ msgstr "Importeer waarden als afgeschermd"
 #: view/common/options-sidebar.phtml:28
 msgid "This will override language settings in basic import settings."
 msgstr ""
+"Dit overschrijft de standaardinstellingen voor taal in de instellingen voor "
+"importeren."
 
 #: view/common/options-sidebar.phtml:35
 msgid "Data type"
-msgstr ""
+msgstr "Datatype"
 
 #: view/common/options-sidebar.phtml:47
 msgid "Resource identifier property"
-msgstr ""
+msgstr "Identificatiekenmerk van het object"
 
 #: view/common/options-sidebar.phtml:48
 msgid "This only takes effect when using the \"Omeka resource\" data type above."
@@ -68,12 +72,12 @@ msgstr ""
 
 #: view/csv-import/index/index.phtml:8
 msgid "Import Settings"
-msgstr ""
+msgstr "Instellingen importeren"
 
 #: view/csv-import/index/index.phtml:8 view/csv-import/index/map.phtml:19
 #: view/csv-import/index/past-imports.phtml:7
 msgid "CSV Import"
-msgstr ""
+msgstr "CSV Import"
 
 #: view/csv-import/index/map.phtml:9
 msgid "items"
@@ -151,11 +155,11 @@ msgstr "Mapping verwijderen"
 
 #: view/csv-import/index/map.phtml:107
 msgid "Data type:"
-msgstr ""
+msgstr "Datatype:"
 
 #: view/csv-import/index/map.phtml:112
 msgid "Multivalue"
-msgstr ""
+msgstr "Meerdere waarden"
 
 #: view/csv-import/index/map.phtml:116
 msgid "Language:"
@@ -163,15 +167,15 @@ msgstr "Taal:"
 
 #: view/csv-import/index/map.phtml:121
 msgid "Private values"
-msgstr ""
+msgstr "Privé waardes"
 
 #: view/csv-import/index/map.phtml:125
 msgid "Resource identifier property:"
-msgstr ""
+msgstr "Identificatiekenmerk van het object:"
 
 #: view/csv-import/index/past-imports.phtml:7
 msgid "Past Imports"
-msgstr ""
+msgstr "Vorige imports"
 
 #: view/csv-import/index/past-imports.phtml:20
 msgid "Undo"
@@ -208,20 +212,20 @@ msgstr "Bezig met ongedaan maken"
 
 #: view/csv-import/mapping-sidebar/item-set.phtml:3
 msgid "Item set-specific data"
-msgstr ""
+msgstr "Collectie specifieke gegevens"
 
 #: view/csv-import/mapping-sidebar/item.phtml:3
 msgid "Item-specific data"
-msgstr ""
+msgstr "Object specifieke gegevens"
 
 #: view/csv-import/mapping-sidebar/item.phtml:7
 msgid "Item set (by selected property)"
-msgstr ""
+msgstr "Collectie (op gekozen eigenschap)"
 
 #: view/csv-import/mapping-sidebar/item.phtml:14
 #: view/csv-import/mapping-sidebar/media.phtml:14
 msgid "Internal ID"
-msgstr ""
+msgstr "Interne ID"
 
 #: view/csv-import/mapping-sidebar/media-source.phtml:3
 #: view/csv-import/mapping-sidebar/media-source.phtml:6
@@ -234,7 +238,7 @@ msgstr ""
 
 #: view/csv-import/mapping-sidebar/media.phtml:7
 msgid "Item (by selected property)"
-msgstr ""
+msgstr "Object (op gekozen eigenschap)"
 
 #: view/csv-import/mapping-sidebar/media.phtml:8
 msgid ""
@@ -245,7 +249,7 @@ msgstr ""
 #: view/csv-import/mapping-sidebar/resource.phtml:3
 #: view/csv-import/mapping-sidebar/resource.phtml:7
 msgid "Generic data"
-msgstr ""
+msgstr "Algemene gegevens"
 
 #: view/csv-import/mapping-sidebar/resource.phtml:9
 msgid "Resource template (by label)"
@@ -253,7 +257,7 @@ msgstr "Objectsjabloon (op label)"
 
 #: view/csv-import/mapping-sidebar/resource.phtml:10
 msgid "Resource class (by term)"
-msgstr ""
+msgstr "Object klasse (op term)"
 
 #: view/csv-import/mapping-sidebar/resource.phtml:12
 msgid "Owner (by email address)"
@@ -261,249 +265,136 @@ msgstr "Eigenaar (op e-mailadres)"
 
 #: view/csv-import/mapping-sidebar/resource.phtml:14
 msgid "Visibility public/private"
-msgstr ""
+msgstr "Zichtbaarheid openbaar/privé"
 
 #: view/csv-import/mapping-sidebar/user.phtml:3
 #: view/csv-import/mapping-sidebar/user.phtml:6
 msgid "Users info"
 msgstr "Gebruikersinformatie"
 
-#: src/Mapping/ItemSetMapping.php:8
-msgid "Item set data"
-msgstr ""
+#: src/Form/ImportForm.php:15
+msgid "comma"
+msgstr "komma"
 
-#: src/Mapping/UserMapping.php:8
-msgid "User info"
-msgstr ""
+#: src/Form/ImportForm.php:16
+msgid "semi-colon"
+msgstr "puntkomma"
 
-#: src/Mapping/ItemMapping.php:8
-msgid "Item data"
-msgstr ""
+#: src/Form/ImportForm.php:17
+msgid "colon"
+msgstr "dubbele punt"
 
-#: src/Mapping/ResourceMapping.php:9
-msgid "Resource data"
-msgstr ""
+#: src/Form/ImportForm.php:18
+msgid "tabulation"
+msgstr "tab"
 
-#: src/Mapping/ResourceMapping.php:64
-#, php-format
-msgid "\"%s\" is not a valid resource type."
-msgstr ""
+#: src/Form/ImportForm.php:19
+msgid "carriage return"
+msgstr "regelafbreking"
 
-#: src/Mapping/PropertyMapping.php:133
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource."
-msgstr ""
+#: src/Form/ImportForm.php:20
+msgid "space"
+msgstr "spatie"
 
-#: src/Mapping/AbstractResourceMapping.php:240
-#, php-format
-msgid "\"%s\" (%s) is not a valid item set."
-msgstr ""
+#: src/Form/ImportForm.php:21
+msgid "pipe"
+msgstr "verticaal streepje"
 
-#: src/Mapping/AbstractResourceMapping.php:262
-#, php-format
-msgid "An item identifier is required to process action \"%s\"."
-msgstr ""
+#: src/Form/ImportForm.php:32
+msgid "double quote"
+msgstr "dubbele aanhalingstekens"
 
-#: src/Mapping/AbstractResourceMapping.php:275
-#, php-format
-msgid "\"%s\" (%s) is not a valid item identifier."
-msgstr ""
+#: src/Form/ImportForm.php:33
+msgid "single quote"
+msgstr "enkel aanhalingsteken"
 
-#: src/Mapping/AbstractResourceMapping.php:289
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource identifier."
-msgstr ""
+#: src/Form/ImportForm.php:34
+msgid "hash"
+msgstr "hekje"
 
-#: src/Mapping/AbstractResourceMapping.php:303
-#: src/Mapping/AbstractResourceMapping.php:310
-#, php-format
-msgid "\"%s\" is not a valid Resource Template name."
-msgstr ""
+#: src/Form/ImportForm.php:58
+msgid "Spreadsheet (csv, tsv or ods)"
+msgstr "Spreadsheet (csv, tsv of ods)"
 
-#: src/Mapping/AbstractResourceMapping.php:323
-#: src/Mapping/AbstractResourceMapping.php:332
-#, php-format
+#: src/Form/ImportForm.php:59
 msgid ""
-"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
-" on the Vocabularies page."
+"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
+" formats."
 msgstr ""
+"Het te uploaden bestand in CSV, TSV of ODS-formaat. Voor het aanmaken van "
+"bestanden die voldoen aan standaarden wordt LibreOffice geadviseerd."
 
-#: src/Mapping/AbstractResourceMapping.php:346
-#: src/Mapping/AbstractResourceMapping.php:353
-#, php-format
-msgid "\"%s\" is not a valid user email address."
-msgstr "\"%s\" is geen geldig e-mailadres voor een gebruiker"
+#: src/Form/ImportForm.php:78
+msgid "CSV column delimiter"
+msgstr "CSV kolomscheidingsteken"
 
-#: src/Mapping/MediaMapping.php:8
-msgid "Media data"
-msgstr ""
-
-#: src/Source/CsvFile.php:84
-msgid "File is not UTF-8 encoded."
-msgstr "Het bestand heeft geen UTF-8-indeling"
-
-#: src/Source/AbstractSpreadsheet.php:34
-#, php-format
+#: src/Form/ImportForm.php:79
 msgid ""
-"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
-"required."
+"A single character that will be used to separate columns in the csv file."
 msgstr ""
-"De PHP-extensies \"zip\" en \"xml\" zijn benodigd om een %sbestand te kunnen"
-" importeren."
+"Een enkelvoudig teken waarmee de kolommen in het CSV-bestand worden "
+"gescheiden."
 
-#: src/Source/AbstractSource.php:74
-msgid "The source is undefined."
-msgstr ""
+#: src/Form/ImportForm.php:93
+msgid "CSV column enclosure"
+msgstr "CSV scheidingsteken voor tekst"
 
-#: src/Source/AbstractSource.php:79
-msgid "The source is empty."
-msgstr "Het bronbestand is leeg"
-
-#: src/Source/AbstractSource.php:85
-msgid "No file to process."
-msgstr "Geen bestand om te verwerken."
-
-#: src/Source/AbstractSource.php:92
-msgid "The rows are not all the same number of columns."
-msgstr "De rijen hebben niet allemaal hetzelfde aantal kolommen."
-
-#: src/Job/Import.php:16
-msgid "create"
-msgstr "aanmaken"
-
-#: src/Job/Import.php:17
-msgid "append"
-msgstr "toevoegen"
-
-#: src/Job/Import.php:18
-msgid "revise"
-msgstr "herzien"
-
-#: src/Job/Import.php:19
-msgid "update"
-msgstr "bijwerken"
-
-#: src/Job/Import.php:20
-msgid "replace"
-msgstr "vervangen"
-
-#: src/Job/Import.php:21
-msgid "delete"
-msgstr "verwijderen"
-
-#: src/Job/Import.php:22
-msgid "skip"
-msgstr "overslaan"
-
-#: src/Job/Import.php:149
-msgid "The file seems empty."
-msgstr "Het bestand lijkt leeg te zijn."
-
-#: src/Job/Import.php:158 src/Controller/IndexController.php:114
-msgid "The file is not valid."
-msgstr "Het bestand is ongeldig."
-
-#: src/Job/Import.php:199
-#, php-format
-msgid "The job \"Import\" was stopped: %d rows processed."
-msgstr "De opdracht \"importeren\" werd gestopt: %d rijen verwerkt."
-
-#: src/Job/Import.php:210
-#, php-format
-msgid "%d empty lines were skipped."
-msgstr "%d lege regels werden overgeslagen."
-
-#: src/Job/Import.php:290 src/Job/Import.php:319
-#, php-format
+#: src/Form/ImportForm.php:94
 msgid ""
-"The following identifiers are not associated with a resource and were "
-"skipped: \"%s\"."
+"A single character that will be used to separate columns in the csv file. "
+"The enclosure can be omitted when the content does not contain the "
+"delimiter."
 msgstr ""
-"De volgende identificatiekenmerken konden niet gekoppeld worden aan een "
-"object en zijn overgeslagen: \"%s\"."
+"Een enkelvoudig teken dat alle tekst van een kolom omsluit. Het teken kan "
+"achterwege blijven wanneer de tekst geen kolomscheidingsteken bevat."
 
-#: src/Job/Import.php:417
-#, php-format
-msgid "The update mode \"%s\" is unsupported for %s currently."
-msgstr "De bijwerk-modus \"%s\" wordt voor %s momenteel niet ondersteund."
+#: src/Form/ImportForm.php:107
+msgid "The type of data being imported"
+msgstr "Het soort data dat geïmporteerd zal worden."
 
-#: src/Job/Import.php:451
-#, php-format
-msgid "%d %s were updated (%s): %s."
-msgstr "%d%s zijn geüpdatet (%s): %s."
+#: src/Form/ImportForm.php:112
+msgid "Mixed resources"
+msgstr "Gemengde objecten"
 
-#: src/Job/Import.php:454
-#, php-format
-msgid "None of the %d %s were updated (%s)."
-msgstr "Geen van de %d %szijn geüpdatet (%s)."
+#: src/Form/ImportForm.php:125
+msgid "Automap with simple labels"
+msgstr "Automatisch mappen met eenvoudige labels"
 
-#: src/Job/Import.php:487
-#, php-format
-msgid "%d %s were removed: %s."
-msgstr "%d %s zijn verwijderd: %s."
-
-#: src/Job/Import.php:505
-#, php-format
-msgid "A media to create is not attached to an item (%s)."
+#: src/Form/ImportForm.php:126
+msgid ""
+"If checked, column headings that match property labels will be mapped "
+"automatically (for example, \"Title\" to dcterms:title)."
 msgstr ""
+"Wanneer deze optie aangevinkt is worden kolomkoppen die overeenkomen met "
+"eigenschapslabels automatisch gemapt (bijvoorbeeld \"Title\" naar "
+"dcterms:title)."
 
-#: src/Job/Import.php:507
-msgid "unknown ingester"
-msgstr ""
-
-#: src/Job/Import.php:643
-msgid "A resource type is required to import a resource."
-msgstr "Om een object te kunnen importeren is een objecttype verplicht."
-
-#: src/Job/Import.php:1094
-msgid "Resource type is empty."
-msgstr "Objecttype is leeg."
-
-#: src/Job/Import.php:1099
-#, php-format
-msgid "Resource type \"%s\" is not managed."
-msgstr "Objecttype \"%s\" wordt niet beheerd."
-
-#: src/Job/Import.php:1119
-msgid "action"
-msgstr ""
-
-#: src/Job/Import.php:1126
-#, php-format
-msgid "The action \"%s\" requires a resource identifier property."
-msgstr ""
-
-#: src/Job/Import.php:1131
-#, php-format
-msgid "The action \"%s\" is not available for resource type \"%s\" currently."
-msgstr ""
-
-#: src/Job/Import.php:1139
-#, php-format
-msgid "The action \"%s\" for unidentified resources is not managed."
-msgstr ""
-
-#: src/Job/Undo.php:22
-#, php-format
-msgid "The job \"Undo\" was stopped: %d/%d resources processed."
-msgstr "De opdracht \"Ongedaan maken\" is gestopt: %d/%d objecten verwerkt."
+#: src/Form/ImportForm.php:141
+msgid "A note about the purpose or source of this import"
+msgstr "Een opmerking betreffende het doel of de bron van deze import."
 
 #: src/Form/MappingForm.php:87
 msgid ""
 "Assign a resource template to all imported resources. Specific mappings can "
 "override this setting."
 msgstr ""
+"Een objectsjabloon toewijzen aan alle geïmporteerde objecten. Specifieke "
+"mapping kan deze instelling overschrijven."
 
 #: src/Form/MappingForm.php:110
 msgid ""
 "Assign a resource class to all imported resources. Specific mappings can "
 "override this setting."
 msgstr ""
+"Een objectklasse toewijzen aan alle geïmporteerde objecten. Specifieke "
+"mapping kan deze instelling overschrijven."
 
 #: src/Form/MappingForm.php:131
 msgid ""
 "If not set, the default owner for new resources will be the current user."
 msgstr ""
+"Indien niet ingesteld, wordt de huidige gebruiker de eigenaar van de nieuwe "
+"objecten."
 
 #: src/Form/MappingForm.php:139 src/Form/MappingForm.php:145
 msgid "Select a user"
@@ -514,16 +405,20 @@ msgid ""
 "Set visibility for all imported resources. Specific mappings can override "
 "this setting."
 msgstr ""
+"Stel zichtbaarheid in voor alle geïmporteerde objecten. Specifieke mapping "
+"kan deze instelling overschrijven."
 
 #: src/Form/MappingForm.php:173
 msgid "Open/closed to additions"
-msgstr ""
+msgstr "Open/gesloten voor toevoeging"
 
 #: src/Form/MappingForm.php:174 src/Form/MappingForm.php:224
 msgid ""
 "Set whether imported item sets are open to additions. Specific mappings can "
 "override this setting."
 msgstr ""
+"Stel in of collecties open zijn voor toevoeging. Specifieke mapping kan deze"
+" instelling overschrijven."
 
 #: src/Form/MappingForm.php:177 src/Form/MappingForm.php:227
 msgid "Closed"
@@ -531,15 +426,15 @@ msgstr "Gesloten"
 
 #: src/Form/MappingForm.php:223
 msgid "Item sets open/closed to additions"
-msgstr ""
+msgstr "Collecties open/gesloten voor toevoeging"
 
 #: src/Form/MappingForm.php:242
 msgid "Item sets for items"
-msgstr ""
+msgstr "Collecties voor objecten"
 
 #: src/Form/MappingForm.php:261
 msgid "Sites for items"
-msgstr ""
+msgstr "Sites voor objecten"
 
 #: src/Form/MappingForm.php:271
 msgid "Multivalue separator"
@@ -664,125 +559,250 @@ msgstr ""
 "te raden om dit aantal op 1 in te stellen om problemen tijdens het "
 "importeren te voorkomen."
 
-#: src/Form/ImportForm.php:15
-msgid "comma"
-msgstr "komma"
-
-#: src/Form/ImportForm.php:16
-msgid "semi-colon"
-msgstr "puntkomma"
-
-#: src/Form/ImportForm.php:17
-msgid "colon"
-msgstr "dubbele punt"
-
-#: src/Form/ImportForm.php:18
-msgid "tabulation"
-msgstr "tab"
-
-#: src/Form/ImportForm.php:19
-msgid "carriage return"
-msgstr "regelafbreking"
-
-#: src/Form/ImportForm.php:20
-msgid "space"
-msgstr "spatie"
-
-#: src/Form/ImportForm.php:21
-msgid "pipe"
-msgstr "verticaal streepje"
-
-#: src/Form/ImportForm.php:32
-msgid "double quote"
-msgstr "dubbele aanhalingstekens"
-
-#: src/Form/ImportForm.php:33
-msgid "single quote"
-msgstr "enkel aanhalingsteken"
-
-#: src/Form/ImportForm.php:34
-msgid "hash"
-msgstr "hekje"
-
-#: src/Form/ImportForm.php:58
-msgid "Spreadsheet (csv, tsv or ods)"
-msgstr "Spreadsheet (csv, tsv of ods)"
-
-#: src/Form/ImportForm.php:59
-msgid ""
-"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
-" formats."
-msgstr ""
-"Het te uploaden bestand in CSV, TSV of ODS-formaat. Voor het aanmaken van "
-"bestanden die voldoen aan standaarden wordt LibreOffice geadviseerd."
-
-#: src/Form/ImportForm.php:78
-msgid "CSV column delimiter"
-msgstr "CSV kolomscheidingsteken"
-
-#: src/Form/ImportForm.php:79
-msgid ""
-"A single character that will be used to separate columns in the csv file."
-msgstr ""
-"Een enkelvoudig teken waarmee de kolommen in het CSV-bestand worden "
-"gescheiden."
-
-#: src/Form/ImportForm.php:93
-msgid "CSV column enclosure"
-msgstr "CSV scheidingsteken voor tekst"
-
-#: src/Form/ImportForm.php:94
-msgid ""
-"A single character that will be used to separate columns in the csv file. "
-"The enclosure can be omitted when the content does not contain the "
-"delimiter."
-msgstr ""
-"Een enkelvoudig teken dat alle tekst van een kolom omsluit. Het teken kan "
-"achterwege blijven wanneer de tekst geen kolomscheidingsteken bevat."
-
-#: src/Form/ImportForm.php:107
-msgid "The type of data being imported"
-msgstr "Het soort data dat geïmporteerd zal worden."
-
-#: src/Form/ImportForm.php:112
-msgid "Mixed resources"
-msgstr "Gemengde objecten"
-
-#: src/Form/ImportForm.php:125
-msgid "Automap with simple labels"
-msgstr "Automatisch mappen met eenvoudige labels"
-
-#: src/Form/ImportForm.php:126
-msgid ""
-"If checked, column headings that match property labels will be mapped "
-"automatically (for example, \"Title\" to dcterms:title)."
-msgstr ""
-"Wanneer deze optie aangevinkt is worden kolomkoppen die overeenkomen met "
-"eigenschapslabels automatisch gemapt (bijvoorbeeld \"Title\" naar "
-"dcterms:title)."
-
-#: src/Form/ImportForm.php:141
-msgid "A note about the purpose or source of this import"
-msgstr "Een opmerking betreffende het doel of de bron van deze import."
-
-#: src/Controller/IndexController.php:97
+#: src/Controller/IndexController.php:100
 msgid "The format of the source cannot be detected."
 msgstr "Het formaat van het bronbestand kan niet worden vastgesteld."
 
-#: src/Controller/IndexController.php:121
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "Het bestand is ongeldig."
+
+#: src/Controller/IndexController.php:125
 msgid "The file has no headers."
 msgstr "Het bestand heeft geen kolomkoppen."
 
-#: src/Controller/IndexController.php:164
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/IndexController.php:173
 #, php-format
 msgid "Importing in background (%sjob #%d%s)"
 msgstr "Aan het importeren op de achtergrond (%sjob #%d%s)"
 
-#: src/Controller/IndexController.php:177
+#: src/Controller/IndexController.php:187
 msgid "Invalid settings."
 msgstr "Onjuiste instellingen."
 
-#: src/Controller/IndexController.php:193
+#: src/Controller/IndexController.php:203
 #, php-format
 msgid "Undo in progress in the following jobs: %s"
 msgstr "Wijzigingen ongedaan aan het maken voor de volgende jobs: %s"
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "Collectiegegevens"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "Object gegevens"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "\"%s\" is geen geldig object type."
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr "\"%s\" (%s) is geen geldige collectie."
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr ""
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr ""
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "\"%s\" (%s) is geen geldig identificatiekenmerk van het object."
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "\"%s\" is geen geldige Objectsjabloon naam."
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr ""
+"\"%s\" is geen geldige objectklasse. Objectklassen moeten een Klasse zijn "
+"die te vinden is op de Vocabulaire pagina."
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "\"%s\" is geen geldig e-mailadres voor een gebruiker"
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr ""
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr "\"%s\" (%s) is geen geldig object."
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "Objectgegevens"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "Gebruikersinformatie"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr ""
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "Het bronbestand is leeg"
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "Geen bestand om te verwerken."
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr "De rijen hebben niet allemaal hetzelfde aantal kolommen."
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "Het bestand heeft geen UTF-8-indeling"
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr ""
+"De PHP-extensies \"zip\" en \"xml\" zijn benodigd om een %sbestand te kunnen"
+" importeren."
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "aanmaken"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr "toevoegen"
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "herzien"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "bijwerken"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "vervangen"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "verwijderen"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "overslaan"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "Het bestand lijkt leeg te zijn."
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr "De opdracht \"importeren\" werd gestopt: %d rijen verwerkt."
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d lege regels werden overgeslagen."
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr ""
+"De volgende identificatiekenmerken konden niet gekoppeld worden aan een "
+"object en zijn overgeslagen: \"%s\"."
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr "De bijwerk-modus \"%s\" wordt voor %s momenteel niet ondersteund."
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr "%d%s zijn geüpdatet (%s): %s."
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr "Geen van de %d %szijn geüpdatet (%s)."
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d %s zijn verwijderd: %s."
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr ""
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr "onbekende ingester"
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr "Om een object te kunnen importeren is een objecttype verplicht."
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "Objecttype is leeg."
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr "Objecttype \"%s\" wordt niet beheerd."
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "actie"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr "De actie \"%s\" vereist een identificatiekenmerk van het object."
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr "De actie \"%s\" is momenteel niet beschikbaar voor object type \"%s\" ."
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr "De actie \"%s\" voor niet-herkende objecten wordt niet ondersteund."
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
+msgstr "De opdracht \"Ongedaan maken\" is gestopt: %d/%d objecten verwerkt."

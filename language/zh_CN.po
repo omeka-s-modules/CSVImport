@@ -5,15 +5,16 @@
 # 
 # Translators:
 # Hong Zhang <zhangh@unlv.nevada.edu>, 2021
+# John Flatness <john@omeka.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-25 15:33-0500\n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
-"Last-Translator: Hong Zhang <zhangh@unlv.nevada.edu>, 2021\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/omeka/teams/14184/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,8 +27,8 @@ msgid "Add mapping: "
 msgstr "添加匹配："
 
 #: view/common/options-sidebar.phtml:4
-msgid "Batch edit column options:"
-msgstr "批量编辑列选项："
+msgid "Batch edit column options"
+msgstr "批量编辑列选项"
 
 #: view/common/options-sidebar.phtml:5
 msgid "Column options:"
@@ -263,221 +264,97 @@ msgstr "可见性公开/私密"
 msgid "Users info"
 msgstr "用户信息"
 
-#: src/Mapping/ItemSetMapping.php:8
-msgid "Item set data"
-msgstr "条目集数据"
+#: src/Form/ImportForm.php:15
+msgid "comma"
+msgstr "逗号"
 
-#: src/Mapping/UserMapping.php:8
-msgid "User info"
-msgstr "用户信息"
+#: src/Form/ImportForm.php:16
+msgid "semi-colon"
+msgstr "分号"
 
-#: src/Mapping/ItemMapping.php:8
-msgid "Item data"
-msgstr "条目数据"
+#: src/Form/ImportForm.php:17
+msgid "colon"
+msgstr "冒号"
 
-#: src/Mapping/ResourceMapping.php:9
-msgid "Resource data"
-msgstr "资源数据"
+#: src/Form/ImportForm.php:18
+msgid "tabulation"
+msgstr "制表"
 
-#: src/Mapping/ResourceMapping.php:64
-#, php-format
-msgid "\"%s\" is not a valid resource type."
-msgstr "“%s”不是一个有效的资源类型。"
+#: src/Form/ImportForm.php:19
+msgid "carriage return"
+msgstr "回车"
 
-#: src/Mapping/PropertyMapping.php:133
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource."
-msgstr ""
+#: src/Form/ImportForm.php:20
+msgid "space"
+msgstr "空格"
 
-#: src/Mapping/AbstractResourceMapping.php:240
-#, php-format
-msgid "\"%s\" (%s) is not a valid item set."
-msgstr "“%s”（%s）不是一个有效的条目集。"
+#: src/Form/ImportForm.php:21
+msgid "pipe"
+msgstr "管道"
 
-#: src/Mapping/AbstractResourceMapping.php:262
-#, php-format
-msgid "An item identifier is required to process action \"%s\"."
-msgstr "需要一个条目识别码来处理“%s”操作。"
+#: src/Form/ImportForm.php:32
+msgid "double quote"
+msgstr "双引号"
 
-#: src/Mapping/AbstractResourceMapping.php:275
-#, php-format
-msgid "\"%s\" (%s) is not a valid item identifier."
-msgstr "“%s”（%s）不是一个有效的条目识别码。"
+#: src/Form/ImportForm.php:33
+msgid "single quote"
+msgstr "单引号"
 
-#: src/Mapping/AbstractResourceMapping.php:289
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource identifier."
-msgstr "“%s”（%s）不是一个有效的资源识别码。"
+#: src/Form/ImportForm.php:34
+msgid "hash"
+msgstr "散列"
 
-#: src/Mapping/AbstractResourceMapping.php:303
-#: src/Mapping/AbstractResourceMapping.php:310
-#, php-format
-msgid "\"%s\" is not a valid Resource Template name."
-msgstr "“%s”不是一个有效的资源模板名称。"
+#: src/Form/ImportForm.php:58
+msgid "Spreadsheet (csv, tsv or ods)"
+msgstr "电子表格（csv，tsv或ods）"
 
-#: src/Mapping/AbstractResourceMapping.php:323
-#: src/Mapping/AbstractResourceMapping.php:332
-#, php-format
+#: src/Form/ImportForm.php:59
 msgid ""
-"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
-" on the Vocabularies page."
-msgstr "“%s”不是一个有效的资源类。资源类必须是在词汇页上的。"
+"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
+" formats."
+msgstr "要上传的CSV，TSV或ODS文件。推荐LibreOffice以兼容格式。"
 
-#: src/Mapping/AbstractResourceMapping.php:346
-#: src/Mapping/AbstractResourceMapping.php:353
-#, php-format
-msgid "\"%s\" is not a valid user email address."
-msgstr "“%s”不是一个有效的用户电子邮件地址。"
+#: src/Form/ImportForm.php:78
+msgid "CSV column delimiter"
+msgstr "CSV列分隔符"
 
-#: src/Mapping/MediaMapping.php:8
-msgid "Media data"
-msgstr "媒介数据"
-
-#: src/Source/CsvFile.php:84
-msgid "File is not UTF-8 encoded."
-msgstr "文件不是UTF-8编码的。"
-
-#: src/Source/AbstractSpreadsheet.php:34
-#, php-format
+#: src/Form/ImportForm.php:79
 msgid ""
-"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
-"required."
-msgstr "为了处理%s文件的导入，要求php后缀“zip”和“xml”。"
+"A single character that will be used to separate columns in the csv file."
+msgstr "在csv文件中用来分隔列的单个字符。"
 
-#: src/Source/AbstractSource.php:74
-msgid "The source is undefined."
-msgstr "该资源未定义。"
+#: src/Form/ImportForm.php:93
+msgid "CSV column enclosure"
+msgstr "CSV的列界限符"
 
-#: src/Source/AbstractSource.php:79
-msgid "The source is empty."
-msgstr "来源是空的。"
-
-#: src/Source/AbstractSource.php:85
-msgid "No file to process."
-msgstr "无待处理文件。"
-
-#: src/Source/AbstractSource.php:92
-msgid "The rows are not all the same number of columns."
-msgstr "各行不都包含相同列数。"
-
-#: src/Job/Import.php:16
-msgid "create"
-msgstr "创建"
-
-#: src/Job/Import.php:17
-msgid "append"
-msgstr "附加"
-
-#: src/Job/Import.php:18
-msgid "revise"
-msgstr "修改"
-
-#: src/Job/Import.php:19
-msgid "update"
-msgstr "更新"
-
-#: src/Job/Import.php:20
-msgid "replace"
-msgstr "替换"
-
-#: src/Job/Import.php:21
-msgid "delete"
-msgstr "删除"
-
-#: src/Job/Import.php:22
-msgid "skip"
-msgstr "跳过"
-
-#: src/Job/Import.php:149
-msgid "The file seems empty."
-msgstr "文件看起来是空的。"
-
-#: src/Job/Import.php:158 src/Controller/IndexController.php:114
-msgid "The file is not valid."
-msgstr "文件是无效的。"
-
-#: src/Job/Import.php:199
-#, php-format
-msgid "The job \"Import\" was stopped: %d rows processed."
-msgstr "“导入”任务已终止。处理了%d行。"
-
-#: src/Job/Import.php:210
-#, php-format
-msgid "%d empty lines were skipped."
-msgstr "%d空行被跳过了。"
-
-#: src/Job/Import.php:290 src/Job/Import.php:319
-#, php-format
+#: src/Form/ImportForm.php:94
 msgid ""
-"The following identifiers are not associated with a resource and were "
-"skipped: \"%s\"."
-msgstr "此识别码没有和一个资源联系起来，在此跳过：“%s”。"
+"A single character that will be used to separate columns in the csv file. "
+"The enclosure can be omitted when the content does not contain the "
+"delimiter."
+msgstr "在csv文件中用来分隔列的单个字符。当内容不包含分隔符时，界限符可以省略。"
 
-#: src/Job/Import.php:417
-#, php-format
-msgid "The update mode \"%s\" is unsupported for %s currently."
-msgstr "目前不支持对%s的更新模式“%s”。"
+#: src/Form/ImportForm.php:107
+msgid "The type of data being imported"
+msgstr "被导入数据的类型"
 
-#: src/Job/Import.php:451
-#, php-format
-msgid "%d %s were updated (%s): %s."
-msgstr "%d%s已更新（%s）：%s。"
+#: src/Form/ImportForm.php:112
+msgid "Mixed resources"
+msgstr "混合资源"
 
-#: src/Job/Import.php:454
-#, php-format
-msgid "None of the %d %s were updated (%s)."
-msgstr "%d%s均未更新（%s）。"
+#: src/Form/ImportForm.php:125
+msgid "Automap with simple labels"
+msgstr "用简单标签自动匹配"
 
-#: src/Job/Import.php:487
-#, php-format
-msgid "%d %s were removed: %s."
-msgstr "%d%s已被删除：%s。"
+#: src/Form/ImportForm.php:126
+msgid ""
+"If checked, column headings that match property labels will be mapped "
+"automatically (for example, \"Title\" to dcterms:title)."
+msgstr "如果点选的话，能匹配到属性标签的列标头将自动匹配（例如：“标题”至dcterms:title）。"
 
-#: src/Job/Import.php:505
-#, php-format
-msgid "A media to create is not attached to an item (%s)."
-msgstr "创建的媒介没有附加到一个条目上（%s）。"
-
-#: src/Job/Import.php:507
-msgid "unknown ingester"
-msgstr ""
-
-#: src/Job/Import.php:643
-msgid "A resource type is required to import a resource."
-msgstr "为导入资源，资源类型是必需的。"
-
-#: src/Job/Import.php:1094
-msgid "Resource type is empty."
-msgstr "资源类型为空。"
-
-#: src/Job/Import.php:1099
-#, php-format
-msgid "Resource type \"%s\" is not managed."
-msgstr "资源类型“%s”未被管理。"
-
-#: src/Job/Import.php:1119
-msgid "action"
-msgstr "操作"
-
-#: src/Job/Import.php:1126
-#, php-format
-msgid "The action \"%s\" requires a resource identifier property."
-msgstr "“%s”操作要求一个资源识别码属性。"
-
-#: src/Job/Import.php:1131
-#, php-format
-msgid "The action \"%s\" is not available for resource type \"%s\" currently."
-msgstr "目前对资源类型“%s”没有可用的操作“%s”。"
-
-#: src/Job/Import.php:1139
-#, php-format
-msgid "The action \"%s\" for unidentified resources is not managed."
-msgstr "对未识别资源的操作“%s”是未管理的。"
-
-#: src/Job/Undo.php:22
-#, php-format
-msgid "The job \"Undo\" was stopped: %d/%d resources processed."
-msgstr ""
+#: src/Form/ImportForm.php:141
+msgid "A note about the purpose or source of this import"
+msgstr "关于该导入的目的或来源的注释"
 
 #: src/Form/MappingForm.php:87
 msgid ""
@@ -631,116 +508,244 @@ msgid ""
 " avoid issues."
 msgstr "行是默认按照20个处理。在某些情况下，设置为 1 可以避免一些问题。"
 
-#: src/Form/ImportForm.php:15
-msgid "comma"
-msgstr "逗号"
-
-#: src/Form/ImportForm.php:16
-msgid "semi-colon"
-msgstr "分号"
-
-#: src/Form/ImportForm.php:17
-msgid "colon"
-msgstr "冒号"
-
-#: src/Form/ImportForm.php:18
-msgid "tabulation"
-msgstr "制表"
-
-#: src/Form/ImportForm.php:19
-msgid "carriage return"
-msgstr "回车"
-
-#: src/Form/ImportForm.php:20
-msgid "space"
-msgstr "空格"
-
-#: src/Form/ImportForm.php:21
-msgid "pipe"
-msgstr "管道"
-
-#: src/Form/ImportForm.php:32
-msgid "double quote"
-msgstr "双引号"
-
-#: src/Form/ImportForm.php:33
-msgid "single quote"
-msgstr "单引号"
-
-#: src/Form/ImportForm.php:34
-msgid "hash"
-msgstr "散列"
-
-#: src/Form/ImportForm.php:58
-msgid "Spreadsheet (csv, tsv or ods)"
-msgstr "电子表格（csv，tsv或ods）"
-
-#: src/Form/ImportForm.php:59
-msgid ""
-"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
-" formats."
-msgstr "要上传的CSV，TSV或ODS文件。推荐LibreOffice以兼容格式。"
-
-#: src/Form/ImportForm.php:78
-msgid "CSV column delimiter"
-msgstr "CSV列分隔符"
-
-#: src/Form/ImportForm.php:79
-msgid ""
-"A single character that will be used to separate columns in the csv file."
-msgstr "在csv文件中用来分隔列的单个字符。"
-
-#: src/Form/ImportForm.php:93
-msgid "CSV column enclosure"
-msgstr "CSV的列界限符"
-
-#: src/Form/ImportForm.php:94
-msgid ""
-"A single character that will be used to separate columns in the csv file. "
-"The enclosure can be omitted when the content does not contain the "
-"delimiter."
-msgstr "在csv文件中用来分隔列的单个字符。当内容不包含分隔符时，界限符可以省略。"
-
-#: src/Form/ImportForm.php:107
-msgid "The type of data being imported"
-msgstr "被导入数据的类型"
-
-#: src/Form/ImportForm.php:112
-msgid "Mixed resources"
-msgstr "混合资源"
-
-#: src/Form/ImportForm.php:125
-msgid "Automap with simple labels"
-msgstr "用简单标签自动匹配"
-
-#: src/Form/ImportForm.php:126
-msgid ""
-"If checked, column headings that match property labels will be mapped "
-"automatically (for example, \"Title\" to dcterms:title)."
-msgstr "如果点选的话，能匹配到属性标签的列标头将自动匹配（例如：“标题”至dcterms:title）。"
-
-#: src/Form/ImportForm.php:141
-msgid "A note about the purpose or source of this import"
-msgstr "关于该导入的目的或来源的注释"
-
-#: src/Controller/IndexController.php:97
+#: src/Controller/IndexController.php:100
 msgid "The format of the source cannot be detected."
 msgstr "无法检测到资源格式。"
 
-#: src/Controller/IndexController.php:121
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "文件是无效的。"
+
+#: src/Controller/IndexController.php:125
 msgid "The file has no headers."
 msgstr "文件没有文件头。"
 
-#: src/Controller/IndexController.php:164
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/IndexController.php:173
 #, php-format
 msgid "Importing in background (%sjob #%d%s)"
 msgstr "后台导入（%s任务#%d%s）"
 
-#: src/Controller/IndexController.php:177
+#: src/Controller/IndexController.php:187
 msgid "Invalid settings."
 msgstr "无效设置。"
 
-#: src/Controller/IndexController.php:193
+#: src/Controller/IndexController.php:203
 #, php-format
 msgid "Undo in progress in the following jobs: %s"
+msgstr ""
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "条目集数据"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "资源数据"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "“%s”不是一个有效的资源类型。"
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr "“%s”（%s）不是一个有效的条目集。"
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr "需要一个条目识别码来处理“%s”操作。"
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr "“%s”（%s）不是一个有效的条目识别码。"
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "“%s”（%s）不是一个有效的资源识别码。"
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "“%s”不是一个有效的资源模板名称。"
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr "“%s”不是一个有效的资源类。资源类必须是在词汇页上的。"
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "“%s”不是一个有效的用户电子邮件地址。"
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr "媒介数据"
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr ""
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "条目数据"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "用户信息"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr "该资源未定义。"
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "来源是空的。"
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "无待处理文件。"
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr "各行不都包含相同列数。"
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "文件不是UTF-8编码的。"
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr "为了处理%s文件的导入，要求php后缀“zip”和“xml”。"
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "创建"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr "附加"
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "修改"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "更新"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "替换"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "删除"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "跳过"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "文件看起来是空的。"
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr "“导入”任务已终止。处理了%d行。"
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d空行被跳过了。"
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr "此识别码没有和一个资源联系起来，在此跳过：“%s”。"
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr "目前不支持对%s的更新模式“%s”。"
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr "%d%s已更新（%s）：%s。"
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr "%d%s均未更新（%s）。"
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d%s已被删除：%s。"
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr "创建的媒介没有附加到一个条目上（%s）。"
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr ""
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr "为导入资源，资源类型是必需的。"
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "资源类型为空。"
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr "资源类型“%s”未被管理。"
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "操作"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr "“%s”操作要求一个资源识别码属性。"
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr "目前对资源类型“%s”没有可用的操作“%s”。"
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr "对未识别资源的操作“%s”是未管理的。"
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
 msgstr ""

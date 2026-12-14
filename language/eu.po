@@ -4,16 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Iametza Interaktiboa, 2022
+# Iametza Interaktiboa, 2024
+# John Flatness <john@omeka.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-25 15:33-0500\n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
-"Last-Translator: Iametza Interaktiboa, 2022\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
 "Language-Team: Basque (https://app.transifex.com/omeka/teams/14184/eu/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -26,8 +27,8 @@ msgid "Add mapping: "
 msgstr "Gehitu mapaketa:"
 
 #: view/common/options-sidebar.phtml:4
-msgid "Batch edit column options:"
-msgstr "Sorta edizio zutabe aukerak:"
+msgid "Batch edit column options"
+msgstr "Sorta edizio zutabe aukerak"
 
 #: view/common/options-sidebar.phtml:5
 msgid "Column options:"
@@ -66,6 +67,8 @@ msgstr "Baliabide identifikatzailearen propietatea"
 #: view/common/options-sidebar.phtml:48
 msgid "This only takes effect when using the \"Omeka resource\" data type above."
 msgstr ""
+"Honek eragina dauka \"Omeka baliabidea\" datu mota aurretiaz erabiltzen "
+"denean bakarrik."
 
 #: view/csv-import/index/index.phtml:8
 msgid "Import Settings"
@@ -78,11 +81,11 @@ msgstr "Inportatu CSV"
 
 #: view/csv-import/index/map.phtml:9
 msgid "items"
-msgstr ""
+msgstr "elementuak"
 
 #: view/csv-import/index/map.phtml:10
 msgid "item sets"
-msgstr ""
+msgstr "elementu multzoak"
 
 #: view/csv-import/index/map.phtml:12
 msgid "mixed resources"
@@ -152,7 +155,7 @@ msgstr "Kendu mapaketa"
 
 #: view/csv-import/index/map.phtml:107
 msgid "Data type:"
-msgstr ""
+msgstr "Data mota:"
 
 #: view/csv-import/index/map.phtml:112
 msgid "Multivalue"
@@ -168,7 +171,7 @@ msgstr "Balio pribatuak"
 
 #: view/csv-import/index/map.phtml:125
 msgid "Resource identifier property:"
-msgstr ""
+msgstr "Baliabide identifikatzaile propietatea:"
 
 #: view/csv-import/index/past-imports.phtml:7
 msgid "Past Imports"
@@ -272,401 +275,6 @@ msgstr "Ikusgai publikoa/pribatua"
 msgid "Users info"
 msgstr "Erabiltzaile informazioa"
 
-#: src/Mapping/ItemSetMapping.php:8
-msgid "Item set data"
-msgstr "Elementu multzo datua"
-
-#: src/Mapping/UserMapping.php:8
-msgid "User info"
-msgstr "Erabiltzaile informazioa"
-
-#: src/Mapping/ItemMapping.php:8
-msgid "Item data"
-msgstr "Elementu datua"
-
-#: src/Mapping/ResourceMapping.php:9
-msgid "Resource data"
-msgstr "Baliabide datua"
-
-#: src/Mapping/ResourceMapping.php:64
-#, php-format
-msgid "\"%s\" is not a valid resource type."
-msgstr "\"%s\" ez da baliabide mota egokia."
-
-#: src/Mapping/PropertyMapping.php:133
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource."
-msgstr ""
-
-#: src/Mapping/AbstractResourceMapping.php:240
-#, php-format
-msgid "\"%s\" (%s) is not a valid item set."
-msgstr "\"%s\" (%s) ez da elementu multzo egokia."
-
-#: src/Mapping/AbstractResourceMapping.php:262
-#, php-format
-msgid "An item identifier is required to process action \"%s\"."
-msgstr "Elementu identifikatzailea beharrezkoa da \"%s\" ekintza burutzeko."
-
-#: src/Mapping/AbstractResourceMapping.php:275
-#, php-format
-msgid "\"%s\" (%s) is not a valid item identifier."
-msgstr "\"%s\" (%s) ez da elementu identifikatzaile egokia."
-
-#: src/Mapping/AbstractResourceMapping.php:289
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource identifier."
-msgstr "\"%s\" (%s) ez da baliabide identifikatzaile egokia."
-
-#: src/Mapping/AbstractResourceMapping.php:303
-#: src/Mapping/AbstractResourceMapping.php:310
-#, php-format
-msgid "\"%s\" is not a valid Resource Template name."
-msgstr "\"%s\" ez da baliabide txantiloi izen egokia."
-
-#: src/Mapping/AbstractResourceMapping.php:323
-#: src/Mapping/AbstractResourceMapping.php:332
-#, php-format
-msgid ""
-"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
-" on the Vocabularies page."
-msgstr ""
-"\"%s\" ez da baliabide klase egokia. Baliabide Klaseak, Hiztegien orriko "
-"Klase bat izan behar du."
-
-#: src/Mapping/AbstractResourceMapping.php:346
-#: src/Mapping/AbstractResourceMapping.php:353
-#, php-format
-msgid "\"%s\" is not a valid user email address."
-msgstr "\"%s\" ez da erabiltzaile posta elektroniko egokia."
-
-#: src/Mapping/MediaMapping.php:8
-msgid "Media data"
-msgstr "Multimedia datua"
-
-#: src/Source/CsvFile.php:84
-msgid "File is not UTF-8 encoded."
-msgstr "Fitxategiak ez dauka UTF-8 kodifikazioa."
-
-#: src/Source/AbstractSpreadsheet.php:34
-#, php-format
-msgid ""
-"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
-"required."
-msgstr ""
-"%s fitxategia inportatzeko, php \"zip\" eta \"xml\" luzapenak beharrezkoak "
-"dira."
-
-#: src/Source/AbstractSource.php:74
-msgid "The source is undefined."
-msgstr "Jatorria ez dago zehaztuta."
-
-#: src/Source/AbstractSource.php:79
-msgid "The source is empty."
-msgstr "Jatorria hutsik dago."
-
-#: src/Source/AbstractSource.php:85
-msgid "No file to process."
-msgstr "Ez dago fitxategirik prozesatzeko."
-
-#: src/Source/AbstractSource.php:92
-msgid "The rows are not all the same number of columns."
-msgstr "Ilara guztiek ez dute zutabe kopuru bera."
-
-#: src/Job/Import.php:16
-msgid "create"
-msgstr "sortu"
-
-#: src/Job/Import.php:17
-msgid "append"
-msgstr "gehitu"
-
-#: src/Job/Import.php:18
-msgid "revise"
-msgstr "errebisatu"
-
-#: src/Job/Import.php:19
-msgid "update"
-msgstr "eguneratu"
-
-#: src/Job/Import.php:20
-msgid "replace"
-msgstr "ordezkatu"
-
-#: src/Job/Import.php:21
-msgid "delete"
-msgstr "ezabatu"
-
-#: src/Job/Import.php:22
-msgid "skip"
-msgstr "saltatu"
-
-#: src/Job/Import.php:149
-msgid "The file seems empty."
-msgstr "Fitxategia hutsik dagoela dirudi."
-
-#: src/Job/Import.php:158 src/Controller/IndexController.php:114
-msgid "The file is not valid."
-msgstr "Fitxategia ez da egokia."
-
-#: src/Job/Import.php:199
-#, php-format
-msgid "The job \"Import\" was stopped: %d rows processed."
-msgstr "\"Inportatu\" lana gelditu egin da: %d ilara prozesatu dira."
-
-#: src/Job/Import.php:210
-#, php-format
-msgid "%d empty lines were skipped."
-msgstr "%d lerro huts saltatu dira."
-
-#: src/Job/Import.php:290 src/Job/Import.php:319
-#, php-format
-msgid ""
-"The following identifiers are not associated with a resource and were "
-"skipped: \"%s\"."
-msgstr ""
-"Hurrengo identifikatzialeek ez dute baliabiderik lotuta eta saltatu egin "
-"dira: \"%s\"."
-
-#: src/Job/Import.php:417
-#, php-format
-msgid "The update mode \"%s\" is unsupported for %s currently."
-msgstr "\"%s\" eguneraketa modua, une honetan %sk ez du onartzen.  "
-
-#: src/Job/Import.php:451
-#, php-format
-msgid "%d %s were updated (%s): %s."
-msgstr "%d %s eguneratuak izan dira (%s): %s."
-
-#: src/Job/Import.php:454
-#, php-format
-msgid "None of the %d %s were updated (%s)."
-msgstr "%d %s tik ez da ezer eguneratu (%s)."
-
-#: src/Job/Import.php:487
-#, php-format
-msgid "%d %s were removed: %s."
-msgstr "%d %s ezabatuak izan dira: %s."
-
-#: src/Job/Import.php:505
-#, php-format
-msgid "A media to create is not attached to an item (%s)."
-msgstr "Sortu beharreko multimedia ez dago elementu bati lotuta (%s)."
-
-#: src/Job/Import.php:507
-msgid "unknown ingester"
-msgstr "txertatzeko modu ez ezaguna"
-
-#: src/Job/Import.php:643
-msgid "A resource type is required to import a resource."
-msgstr "Baliabide mota zehaztea beharrezkoa da baliabideak inportatzeko."
-
-#: src/Job/Import.php:1094
-msgid "Resource type is empty."
-msgstr "Baliabide mota hutsik dago."
-
-#: src/Job/Import.php:1099
-#, php-format
-msgid "Resource type \"%s\" is not managed."
-msgstr "\"%s\" baliabide mota ez da kudeatzen."
-
-#: src/Job/Import.php:1119
-msgid "action"
-msgstr "ekintza"
-
-#: src/Job/Import.php:1126
-#, php-format
-msgid "The action \"%s\" requires a resource identifier property."
-msgstr "\"%s\" ekintzak baliabidearen identifikatzaile propietatea behar du."
-
-#: src/Job/Import.php:1131
-#, php-format
-msgid "The action \"%s\" is not available for resource type \"%s\" currently."
-msgstr "\"%s\" ekintza ez dago erabilgarri \"%s\" baliabide motarentzat une honetan."
-
-#: src/Job/Import.php:1139
-#, php-format
-msgid "The action \"%s\" for unidentified resources is not managed."
-msgstr "\"%s\" ekintza identifikatu gabeko baliabideentzat ez da kudeatzen."
-
-#: src/Job/Undo.php:22
-#, php-format
-msgid "The job \"Undo\" was stopped: %d/%d resources processed."
-msgstr "\"Desegin\" lana gelditu egin da: %d/%d baliabide prozesatu dira."
-
-#: src/Form/MappingForm.php:87
-msgid ""
-"Assign a resource template to all imported resources. Specific mappings can "
-"override this setting."
-msgstr ""
-"Esleitu baliabide txantiloia inportatutaiko baliabide guztientzat. Mapaketa "
-"zehatzek ezarpen hau gainidatzi dezakete."
-
-#: src/Form/MappingForm.php:110
-msgid ""
-"Assign a resource class to all imported resources. Specific mappings can "
-"override this setting."
-msgstr ""
-"Esleitu baliabide klasea inportatutako baliabide guztientzat. Mapaketa "
-"zehatzek ezarpen hau gainidatzi dezakete."
-
-#: src/Form/MappingForm.php:131
-msgid ""
-"If not set, the default owner for new resources will be the current user."
-msgstr ""
-"Ez bada ezartzen, baliabide berrien defektuzko jabea uneko erabiltzailea "
-"izango da."
-
-#: src/Form/MappingForm.php:139 src/Form/MappingForm.php:145
-msgid "Select a user"
-msgstr "Hautatu erabiltzailea"
-
-#: src/Form/MappingForm.php:156
-msgid ""
-"Set visibility for all imported resources. Specific mappings can override "
-"this setting."
-msgstr ""
-"Ezarri ikusgaitasuna inportatutako baliabide guztientzat. Mapaketa zehatzek "
-"ezarpen hau gainidatzi dezakete."
-
-#: src/Form/MappingForm.php:173
-msgid "Open/closed to additions"
-msgstr "Irekita/itxita adizioentzat"
-
-#: src/Form/MappingForm.php:174 src/Form/MappingForm.php:224
-msgid ""
-"Set whether imported item sets are open to additions. Specific mappings can "
-"override this setting."
-msgstr ""
-"Ezarri inportatutako elementu multzoak adizioetarako irekita dauden ala ez. "
-"Mapaketa zehatzek ezarpen hau gainidatzi dezakete."
-
-#: src/Form/MappingForm.php:177 src/Form/MappingForm.php:227
-msgid "Closed"
-msgstr "Itxita"
-
-#: src/Form/MappingForm.php:223
-msgid "Item sets open/closed to additions"
-msgstr "Elementu multzoak irekita/itxita adizioentzat"
-
-#: src/Form/MappingForm.php:242
-msgid "Item sets for items"
-msgstr "Elementuentzat elementu multzoak"
-
-#: src/Form/MappingForm.php:261
-msgid "Sites for items"
-msgstr "Elementuen atariak"
-
-#: src/Form/MappingForm.php:271
-msgid "Multivalue separator"
-msgstr "Balio anizkoitz banatzailea"
-
-#: src/Form/MappingForm.php:272
-msgid "The separator to use for columns with multiple values"
-msgstr "Erabiliko den banatzailea balio anizkoitzat dituzten zutabeentzat"
-
-#: src/Form/MappingForm.php:287
-msgid ""
-"Language setting to apply to all imported literal data. Individual property "
-"mappings can override the setting here."
-msgstr ""
-"Inportatutako informazio literalari aplikatu beharreko hizkuntza ezarpena. "
-"Bakarkako propietate mapaketek ezarpen hau gainidatzi dezakete."
-
-#: src/Form/MappingForm.php:310
-msgid "Create (Each row in the CSV will become a new resource)"
-msgstr ""
-
-#: src/Form/MappingForm.php:311
-msgid ""
-"Append (Add new data to the resource, based on an identifier for an existing"
-" resource)"
-msgstr ""
-
-#: src/Form/MappingForm.php:312
-msgid ""
-"Revise (Replace existing fields of the resource with data from the CSV, "
-"except if the corresponding cell in the CSV is empty)"
-msgstr ""
-
-#: src/Form/MappingForm.php:313
-msgid ""
-"Update (Replace existing fields of the resource with data from the CSV, even"
-" when the corresponding cell in the CSV is empty)"
-msgstr ""
-
-#: src/Form/MappingForm.php:314
-msgid ""
-"Replace (Remove all properties of the resource, then add new information "
-"from the CSV)"
-msgstr ""
-
-#: src/Form/MappingForm.php:315
-msgid "Delete (Delete any resources matched by the identifiers)"
-msgstr ""
-
-#: src/Form/MappingForm.php:323
-msgid ""
-"By default, an import creates new resources. Select from this dropdown to "
-"choose an alternate action for the import. For more information on each "
-"action, see <a href=\"https://omeka.org/s/docs/user-"
-"manual/modules/csvimport/#media-import-advanced-settings\" "
-"target=\"_blank\">the documentation</a>."
-msgstr ""
-
-#: src/Form/MappingForm.php:338
-msgid "Resource identifier column"
-msgstr "Baliabide identifikatzailearen zutabea"
-
-#: src/Form/MappingForm.php:358
-msgid ""
-"Use this property, generally \"dcterms:identifier\", to identify the "
-"existing resources, so it will be possible to update them. One column of the"
-" file must map the selected property. In all cases, it is strongly "
-"recommended to add one ore more unique identifiers to all your resources."
-msgstr ""
-"Erabili propietate hau, orokorki \"dcterms:identifier\", existitzen diren "
-"baliabideak identifikatzeko, berauek eguneratzea posible izan dadin. "
-"Fitxategiko zutabe bat hautatutako propietatearekin bat etorri behar da. "
-"Kasu guztietan, bereziki gomendatzen da baliabide guztiei identifikatzaile "
-"esklusibo bat baino gehiago gehitzea."
-
-#: src/Form/MappingForm.php:378
-msgid "Action on unidentified resources"
-msgstr "Identifikatu gabeko baliabideentzako ekintza"
-
-#: src/Form/MappingForm.php:379
-msgid ""
-"This option determines what to do when a resource does not exist but the "
-"action applies to an existing resource (\"Append\", \"Update\", or "
-"\"Replace\"). This option is not used when the main action is \"Create\", "
-"\"Delete\" or \"Skip\"."
-msgstr ""
-"Aukera honek zehazten du zer egin baliabidea ez denean existitzen baina "
-"akzioa existitzen den baliabide batena denean (\"Gehitu\", \"Aldatu\", edo "
-"\"Ordezkatu\"). Aukera hau ez da erabiltzen akzioa nagusia \"Sortu\", "
-"\"Ezabatu\" edo \"Salto\" denean."
-
-#: src/Form/MappingForm.php:381
-msgid "Skip the row"
-msgstr "Errenkada saltatu"
-
-#: src/Form/MappingForm.php:382
-msgid "Create a new resource"
-msgstr "Sortu baliabide berria"
-
-#: src/Form/MappingForm.php:396
-msgid "Number of rows to process by batch"
-msgstr "Sortan prozesatuko diren errenkada kopurua"
-
-#: src/Form/MappingForm.php:397
-msgid ""
-"By default, rows are processed by 20. In some cases, to set a value of 1 may"
-" avoid issues."
-msgstr ""
-"Defektuz, errenkadak 20naka prozesatzen dira. Kasu batzuetan, balioa 1era "
-"jartzeak arazoak ekidin ditzake."
-
 #: src/Form/ImportForm.php:15
 msgid "comma"
 msgstr "koma"
@@ -766,24 +374,425 @@ msgstr ""
 msgid "A note about the purpose or source of this import"
 msgstr "Inportazio honen helburu edo iturburuaren inguruko oharra"
 
-#: src/Controller/IndexController.php:97
+#: src/Form/MappingForm.php:87
+msgid ""
+"Assign a resource template to all imported resources. Specific mappings can "
+"override this setting."
+msgstr ""
+"Esleitu baliabide txantiloia inportatutaiko baliabide guztientzat. Mapaketa "
+"zehatzek ezarpen hau gainidatzi dezakete."
+
+#: src/Form/MappingForm.php:110
+msgid ""
+"Assign a resource class to all imported resources. Specific mappings can "
+"override this setting."
+msgstr ""
+"Esleitu baliabide klasea inportatutako baliabide guztientzat. Mapaketa "
+"zehatzek ezarpen hau gainidatzi dezakete."
+
+#: src/Form/MappingForm.php:131
+msgid ""
+"If not set, the default owner for new resources will be the current user."
+msgstr ""
+"Ez bada ezartzen, baliabide berrien defektuzko jabea uneko erabiltzailea "
+"izango da."
+
+#: src/Form/MappingForm.php:139 src/Form/MappingForm.php:145
+msgid "Select a user"
+msgstr "Hautatu erabiltzailea"
+
+#: src/Form/MappingForm.php:156
+msgid ""
+"Set visibility for all imported resources. Specific mappings can override "
+"this setting."
+msgstr ""
+"Ezarri ikusgaitasuna inportatutako baliabide guztientzat. Mapaketa zehatzek "
+"ezarpen hau gainidatzi dezakete."
+
+#: src/Form/MappingForm.php:173
+msgid "Open/closed to additions"
+msgstr "Irekita/itxita adizioentzat"
+
+#: src/Form/MappingForm.php:174 src/Form/MappingForm.php:224
+msgid ""
+"Set whether imported item sets are open to additions. Specific mappings can "
+"override this setting."
+msgstr ""
+"Ezarri inportatutako elementu multzoak adizioetarako irekita dauden ala ez. "
+"Mapaketa zehatzek ezarpen hau gainidatzi dezakete."
+
+#: src/Form/MappingForm.php:177 src/Form/MappingForm.php:227
+msgid "Closed"
+msgstr "Itxita"
+
+#: src/Form/MappingForm.php:223
+msgid "Item sets open/closed to additions"
+msgstr "Elementu multzoak irekita/itxita adizioentzat"
+
+#: src/Form/MappingForm.php:242
+msgid "Item sets for items"
+msgstr "Elementuentzat elementu multzoak"
+
+#: src/Form/MappingForm.php:261
+msgid "Sites for items"
+msgstr "Elementuen atariak"
+
+#: src/Form/MappingForm.php:271
+msgid "Multivalue separator"
+msgstr "Balio anizkoitz banatzailea"
+
+#: src/Form/MappingForm.php:272
+msgid "The separator to use for columns with multiple values"
+msgstr "Erabiliko den banatzailea balio anizkoitzat dituzten zutabeentzat"
+
+#: src/Form/MappingForm.php:287
+msgid ""
+"Language setting to apply to all imported literal data. Individual property "
+"mappings can override the setting here."
+msgstr ""
+"Inportatutako informazio literalari aplikatu beharreko hizkuntza ezarpena. "
+"Bakarkako propietate mapaketek ezarpen hau gainidatzi dezakete."
+
+#: src/Form/MappingForm.php:310
+msgid "Create (Each row in the CSV will become a new resource)"
+msgstr "Sortu (CSVko lerro bakoitza baliabide berri bat bihurtzen da)"
+
+#: src/Form/MappingForm.php:311
+msgid ""
+"Append (Add new data to the resource, based on an identifier for an existing"
+" resource)"
+msgstr ""
+"Gehitu (Gehitu informazio berria baliabideari, aurretiaz dagoen baliabide "
+"identifikatzailean oinarrituta)"
+
+#: src/Form/MappingForm.php:312
+msgid ""
+"Revise (Replace existing fields of the resource with data from the CSV, "
+"except if the corresponding cell in the CSV is empty)"
+msgstr ""
+
+#: src/Form/MappingForm.php:313
+msgid ""
+"Update (Replace existing fields of the resource with data from the CSV, even"
+" when the corresponding cell in the CSV is empty)"
+msgstr ""
+
+#: src/Form/MappingForm.php:314
+msgid ""
+"Replace (Remove all properties of the resource, then add new information "
+"from the CSV)"
+msgstr ""
+
+#: src/Form/MappingForm.php:315
+msgid "Delete (Delete any resources matched by the identifiers)"
+msgstr ""
+
+#: src/Form/MappingForm.php:323
+msgid ""
+"By default, an import creates new resources. Select from this dropdown to "
+"choose an alternate action for the import. For more information on each "
+"action, see <a href=\"https://omeka.org/s/docs/user-"
+"manual/modules/csvimport/#media-import-advanced-settings\" "
+"target=\"_blank\">the documentation</a>."
+msgstr ""
+
+#: src/Form/MappingForm.php:338
+msgid "Resource identifier column"
+msgstr "Baliabide identifikatzailearen zutabea"
+
+#: src/Form/MappingForm.php:358
+msgid ""
+"Use this property, generally \"dcterms:identifier\", to identify the "
+"existing resources, so it will be possible to update them. One column of the"
+" file must map the selected property. In all cases, it is strongly "
+"recommended to add one ore more unique identifiers to all your resources."
+msgstr ""
+"Erabili propietate hau, orokorki \"dcterms:identifier\", existitzen diren "
+"baliabideak identifikatzeko, berauek eguneratzea posible izan dadin. "
+"Fitxategiko zutabe bat hautatutako propietatearekin bat etorri behar da. "
+"Kasu guztietan, bereziki gomendatzen da baliabide guztiei identifikatzaile "
+"esklusibo bat baino gehiago gehitzea."
+
+#: src/Form/MappingForm.php:378
+msgid "Action on unidentified resources"
+msgstr "Identifikatu gabeko baliabideentzako ekintza"
+
+#: src/Form/MappingForm.php:379
+msgid ""
+"This option determines what to do when a resource does not exist but the "
+"action applies to an existing resource (\"Append\", \"Update\", or "
+"\"Replace\"). This option is not used when the main action is \"Create\", "
+"\"Delete\" or \"Skip\"."
+msgstr ""
+"Aukera honek zehazten du zer egin baliabidea ez denean existitzen baina "
+"akzioa existitzen den baliabide batena denean (\"Gehitu\", \"Aldatu\", edo "
+"\"Ordezkatu\"). Aukera hau ez da erabiltzen akzioa nagusia \"Sortu\", "
+"\"Ezabatu\" edo \"Salto\" denean."
+
+#: src/Form/MappingForm.php:381
+msgid "Skip the row"
+msgstr "Errenkada saltatu"
+
+#: src/Form/MappingForm.php:382
+msgid "Create a new resource"
+msgstr "Sortu baliabide berria"
+
+#: src/Form/MappingForm.php:396
+msgid "Number of rows to process by batch"
+msgstr "Sortan prozesatuko diren errenkada kopurua"
+
+#: src/Form/MappingForm.php:397
+msgid ""
+"By default, rows are processed by 20. In some cases, to set a value of 1 may"
+" avoid issues."
+msgstr ""
+"Defektuz, errenkadak 20naka prozesatzen dira. Kasu batzuetan, balioa 1era "
+"jartzeak arazoak ekidin ditzake."
+
+#: src/Controller/IndexController.php:100
 msgid "The format of the source cannot be detected."
 msgstr "Ezin da iturburuaren formatua detektatu."
 
-#: src/Controller/IndexController.php:121
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "Fitxategia ez da egokia."
+
+#: src/Controller/IndexController.php:125
 msgid "The file has no headers."
 msgstr "Fitxategiak ez du goibururik."
 
-#: src/Controller/IndexController.php:164
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/IndexController.php:173
 #, php-format
 msgid "Importing in background (%sjob #%d%s)"
 msgstr "Atzeko planoan inportatzen (%s lana # %d %s)"
 
-#: src/Controller/IndexController.php:177
+#: src/Controller/IndexController.php:187
 msgid "Invalid settings."
 msgstr "Ezarpen baliogabeak."
 
-#: src/Controller/IndexController.php:193
+#: src/Controller/IndexController.php:203
 #, php-format
 msgid "Undo in progress in the following jobs: %s"
 msgstr "Bertan behera uztea martxan hurrengo lanetan: %s"
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "Elementu multzo datua"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "Baliabide datua"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "\"%s\" ez da baliabide mota egokia."
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr "\"%s\" (%s) ez da elementu multzo egokia."
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr "Elementu identifikatzailea beharrezkoa da \"%s\" ekintza burutzeko."
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr "\"%s\" (%s) ez da elementu identifikatzaile egokia."
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "\"%s\" (%s) ez da baliabide identifikatzaile egokia."
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "\"%s\" ez da baliabide txantiloi izen egokia."
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr ""
+"\"%s\" ez da baliabide klase egokia. Baliabide Klaseak, Hiztegien orriko "
+"Klase bat izan behar du."
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "\"%s\" ez da erabiltzaile posta elektroniko egokia."
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr "Multimedia datua"
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr "\"%s\" (%s) ez da baliabide egoki bat."
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "Elementu datua"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "Erabiltzaile informazioa"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr "Jatorria ez dago zehaztuta."
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "Jatorria hutsik dago."
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "Ez dago fitxategirik prozesatzeko."
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr "Ilara guztiek ez dute zutabe kopuru bera."
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "Fitxategiak ez dauka UTF-8 kodifikazioa."
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr ""
+"%s fitxategia inportatzeko, php \"zip\" eta \"xml\" luzapenak beharrezkoak "
+"dira."
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "sortu"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr "gehitu"
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "errebisatu"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "eguneratu"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "ordezkatu"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "ezabatu"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "saltatu"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "Fitxategia hutsik dagoela dirudi."
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr "\"Inportatu\" lana gelditu egin da: %d ilara prozesatu dira."
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d lerro huts saltatu dira."
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr ""
+"Hurrengo identifikatzialeek ez dute baliabiderik lotuta eta saltatu egin "
+"dira: \"%s\"."
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr "\"%s\" eguneraketa modua, une honetan %sk ez du onartzen.  "
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr "%d %s eguneratuak izan dira (%s): %s."
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr "%d %s tik ez da ezer eguneratu (%s)."
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d %s ezabatuak izan dira: %s."
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr "Sortu beharreko multimedia ez dago elementu bati lotuta (%s)."
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr "txertatzeko modu ez ezaguna"
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr "Baliabide mota zehaztea beharrezkoa da baliabideak inportatzeko."
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "Baliabide mota hutsik dago."
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr "\"%s\" baliabide mota ez da kudeatzen."
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "ekintza"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr "\"%s\" ekintzak baliabidearen identifikatzaile propietatea behar du."
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr "\"%s\" ekintza ez dago erabilgarri \"%s\" baliabide motarentzat une honetan."
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr "\"%s\" ekintza identifikatu gabeko baliabideentzat ez da kudeatzen."
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
+msgstr "\"Desegin\" lana gelditu egin da: %d/%d baliabide prozesatu dira."

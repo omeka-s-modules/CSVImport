@@ -4,16 +4,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2024
+# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025
+# John Flatness <john@omeka.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-25 15:33-0500\n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
-"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2024\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
 "Language-Team: Catalan (Spain) (https://app.transifex.com/omeka/teams/14184/ca_ES/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,11 +24,11 @@ msgstr ""
 
 #: view/common/mapping-sidebar.phtml:4
 msgid "Add mapping: "
-msgstr ""
+msgstr "Afegeix un mapatge:"
 
 #: view/common/options-sidebar.phtml:4
-msgid "Batch edit column options:"
-msgstr "Opcions d'edició en lot de les columnes:"
+msgid "Batch edit column options"
+msgstr "Opcions d'edició en lot de les columnes"
 
 #: view/common/options-sidebar.phtml:5
 msgid "Column options:"
@@ -38,6 +39,8 @@ msgid ""
 "Highlighted options will apply to selected column headers. Reset an option "
 "to cancel changes."
 msgstr ""
+"Les opcions ressaltades s'aplicaran a les capçaleres de columna "
+"seleccionades. Restabliu una opció per cancel·lar els canvis."
 
 #: view/common/options-sidebar.phtml:11
 msgid "Use multivalue separator"
@@ -50,6 +53,8 @@ msgstr "Importa els valors com a privats"
 #: view/common/options-sidebar.phtml:28
 msgid "This will override language settings in basic import settings."
 msgstr ""
+"Això sobreescriurà la configuració d'idioma dels paràmetres bàsics "
+"d'importació."
 
 #: view/common/options-sidebar.phtml:35
 msgid "Data type"
@@ -62,6 +67,8 @@ msgstr "Propietat amb l'identificador del recurs"
 #: view/common/options-sidebar.phtml:48
 msgid "This only takes effect when using the \"Omeka resource\" data type above."
 msgstr ""
+"Això només té efecte quan s'utilitza el tipus de dades «Recurs Omeka» "
+"anterior."
 
 #: view/csv-import/index/index.phtml:8
 msgid "Import Settings"
@@ -99,7 +106,7 @@ msgstr "Importa els paràmetres"
 
 #: view/csv-import/index/map.phtml:27
 msgid "Map to Omeka S data"
-msgstr ""
+msgstr "Mapa amb les dades de l'Omeka S"
 
 #: view/csv-import/index/map.phtml:29
 msgid "Basic Settings"
@@ -132,7 +139,7 @@ msgstr "Columna"
 
 #: view/csv-import/index/map.phtml:71
 msgid "Mappings"
-msgstr ""
+msgstr "Mapatges"
 
 #: view/csv-import/index/map.phtml:80
 msgid "Select column"
@@ -140,11 +147,11 @@ msgstr "Seleccioneu una columna"
 
 #: view/csv-import/index/map.phtml:84
 msgid "Add mapping"
-msgstr ""
+msgstr "Afegeix un mapatge"
 
 #: view/csv-import/index/map.phtml:97
 msgid "Remove mapping"
-msgstr ""
+msgstr "Suprimeix el mapatge"
 
 #: view/csv-import/index/map.phtml:107
 msgid "Data type:"
@@ -201,19 +208,19 @@ msgstr "Desfet %s"
 
 #: view/csv-import/index/past-imports.phtml:82
 msgid "Undo in progress"
-msgstr ""
+msgstr "Desfent en procés"
 
 #: view/csv-import/mapping-sidebar/item-set.phtml:3
 msgid "Item set-specific data"
-msgstr ""
+msgstr "Dades específiques del conjunt de recursos"
 
 #: view/csv-import/mapping-sidebar/item.phtml:3
 msgid "Item-specific data"
-msgstr ""
+msgstr "Dades específiques del recurs"
 
 #: view/csv-import/mapping-sidebar/item.phtml:7
 msgid "Item set (by selected property)"
-msgstr ""
+msgstr "Conjunt de recursos (segons la propietat seleccionada)"
 
 #: view/csv-import/mapping-sidebar/item.phtml:14
 #: view/csv-import/mapping-sidebar/media.phtml:14
@@ -223,21 +230,23 @@ msgstr "ID intern"
 #: view/csv-import/mapping-sidebar/media-source.phtml:3
 #: view/csv-import/mapping-sidebar/media-source.phtml:6
 msgid "Media source"
-msgstr ""
+msgstr "Font"
 
 #: view/csv-import/mapping-sidebar/media.phtml:3
 msgid "Media-specific data"
-msgstr ""
+msgstr "Dades específiques del fitxer multimèdia"
 
 #: view/csv-import/mapping-sidebar/media.phtml:7
 msgid "Item (by selected property)"
-msgstr ""
+msgstr "Recurs (segons la propietat seleccionada)"
 
 #: view/csv-import/mapping-sidebar/media.phtml:8
 msgid ""
 "There must be an item identifier to create a media. This is generally "
 "\"dcterms:identifier\", but it may be an internal id."
 msgstr ""
+"Cal un identificador del recurs per crear un fitxer multimèdia. Generalment "
+"és «dcterms:identifier», però també pot ser un identificador intern."
 
 #: view/csv-import/mapping-sidebar/resource.phtml:3
 #: view/csv-import/mapping-sidebar/resource.phtml:7
@@ -265,240 +274,128 @@ msgstr "Visibilitat pública / privada"
 msgid "Users info"
 msgstr "Info dels usuaris"
 
-#: src/Mapping/ItemSetMapping.php:8
-msgid "Item set data"
-msgstr ""
+#: src/Form/ImportForm.php:15
+msgid "comma"
+msgstr "coma"
 
-#: src/Mapping/UserMapping.php:8
-msgid "User info"
-msgstr "Informació de l'usuari"
+#: src/Form/ImportForm.php:16
+msgid "semi-colon"
+msgstr "punt i coma"
 
-#: src/Mapping/ItemMapping.php:8
-msgid "Item data"
-msgstr ""
+#: src/Form/ImportForm.php:17
+msgid "colon"
+msgstr "dos punts"
 
-#: src/Mapping/ResourceMapping.php:9
-msgid "Resource data"
-msgstr ""
+#: src/Form/ImportForm.php:18
+msgid "tabulation"
+msgstr "tabulació"
 
-#: src/Mapping/ResourceMapping.php:64
-#, php-format
-msgid "\"%s\" is not a valid resource type."
-msgstr "\"%s\" no és un tipus de recurs vàlid."
+#: src/Form/ImportForm.php:19
+msgid "carriage return"
+msgstr "salt de línia"
 
-#: src/Mapping/PropertyMapping.php:133
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource."
-msgstr "\"%s\" (%s) no és un recurs vàlid."
+#: src/Form/ImportForm.php:20
+msgid "space"
+msgstr "espai"
 
-#: src/Mapping/AbstractResourceMapping.php:240
-#, php-format
-msgid "\"%s\" (%s) is not a valid item set."
-msgstr "\"%s\" (%s) no és un conjunt de recursos vàlid."
+#: src/Form/ImportForm.php:21
+msgid "pipe"
+msgstr "barra vertical (pleca)"
 
-#: src/Mapping/AbstractResourceMapping.php:262
-#, php-format
-msgid "An item identifier is required to process action \"%s\"."
-msgstr "Es requereix un identificador per a l'acció \"%s\"."
+#: src/Form/ImportForm.php:32
+msgid "double quote"
+msgstr "Cometes dobles"
 
-#: src/Mapping/AbstractResourceMapping.php:275
-#, php-format
-msgid "\"%s\" (%s) is not a valid item identifier."
-msgstr "\"%s\" (%s) no és un identificador vàlid."
+#: src/Form/ImportForm.php:33
+msgid "single quote"
+msgstr "Cometes simples"
 
-#: src/Mapping/AbstractResourceMapping.php:289
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource identifier."
-msgstr "\"%s\" (%s) no és un identificador per al recurs vàlid."
+#: src/Form/ImportForm.php:34
+msgid "hash"
+msgstr "coixinet"
 
-#: src/Mapping/AbstractResourceMapping.php:303
-#: src/Mapping/AbstractResourceMapping.php:310
-#, php-format
-msgid "\"%s\" is not a valid Resource Template name."
-msgstr "\"%s\" no és un nom vàlid per a la plantilla del recurs."
+#: src/Form/ImportForm.php:58
+msgid "Spreadsheet (csv, tsv or ods)"
+msgstr "Full de càlcul (csv, tsv o ods)"
 
-#: src/Mapping/AbstractResourceMapping.php:323
-#: src/Mapping/AbstractResourceMapping.php:332
-#, php-format
+#: src/Form/ImportForm.php:59
 msgid ""
-"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
-" on the Vocabularies page."
+"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
+" formats."
 msgstr ""
-"\"%s\" no és una classe vàlida per al recurs. Les classes dels recursos han "
-"d'existir en algun dels vocabularis."
+"El fitxer CSV, TSV o ODS per carregar. El format recomanat és l'ODS del "
+"LibreOffice."
 
-#: src/Mapping/AbstractResourceMapping.php:346
-#: src/Mapping/AbstractResourceMapping.php:353
-#, php-format
-msgid "\"%s\" is not a valid user email address."
-msgstr "\"%s\" no és un email vàlid."
+#: src/Form/ImportForm.php:78
+msgid "CSV column delimiter"
+msgstr "Delimitador de les columnes"
 
-#: src/Mapping/MediaMapping.php:8
-msgid "Media data"
-msgstr ""
-
-#: src/Source/CsvFile.php:84
-msgid "File is not UTF-8 encoded."
-msgstr "El fitxer no té la codificació UTF-8."
-
-#: src/Source/AbstractSpreadsheet.php:34
-#, php-format
+#: src/Form/ImportForm.php:79
 msgid ""
-"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
-"required."
-msgstr ""
+"A single character that will be used to separate columns in the csv file."
+msgstr "Un únic caràcter que s'utilitzarà per separar columnes al fitxer CSV."
 
-#: src/Source/AbstractSource.php:74
-msgid "The source is undefined."
-msgstr ""
+#: src/Form/ImportForm.php:93
+msgid "CSV column enclosure"
+msgstr "Delimitador de les columnes del CSV"
 
-#: src/Source/AbstractSource.php:79
-msgid "The source is empty."
-msgstr "La font és buida."
-
-#: src/Source/AbstractSource.php:85
-msgid "No file to process."
-msgstr "Cap fitxer per processar."
-
-#: src/Source/AbstractSource.php:92
-msgid "The rows are not all the same number of columns."
-msgstr "No totes les files coincideixen amb el nombre de columnes."
-
-#: src/Job/Import.php:16
-msgid "create"
-msgstr "crea"
-
-#: src/Job/Import.php:17
-msgid "append"
-msgstr ""
-
-#: src/Job/Import.php:18
-msgid "revise"
-msgstr "revisa"
-
-#: src/Job/Import.php:19
-msgid "update"
-msgstr "actualitza"
-
-#: src/Job/Import.php:20
-msgid "replace"
-msgstr "reemplaça"
-
-#: src/Job/Import.php:21
-msgid "delete"
-msgstr "suprimeix"
-
-#: src/Job/Import.php:22
-msgid "skip"
-msgstr "salta"
-
-#: src/Job/Import.php:149
-msgid "The file seems empty."
-msgstr "El fitxer sembla que estigui buit."
-
-#: src/Job/Import.php:158 src/Controller/IndexController.php:114
-msgid "The file is not valid."
-msgstr "El fitxer no és vàlid."
-
-#: src/Job/Import.php:199
-#, php-format
-msgid "The job \"Import\" was stopped: %d rows processed."
-msgstr "La tasca \"Importa\" s'ha aturat: %d files processades."
-
-#: src/Job/Import.php:210
-#, php-format
-msgid "%d empty lines were skipped."
-msgstr "%d les línies en blanc s'obviaran."
-
-#: src/Job/Import.php:290 src/Job/Import.php:319
-#, php-format
+#: src/Form/ImportForm.php:94
 msgid ""
-"The following identifiers are not associated with a resource and were "
-"skipped: \"%s\"."
+"A single character that will be used to separate columns in the csv file. "
+"The enclosure can be omitted when the content does not contain the "
+"delimiter."
 msgstr ""
+"Un únic caràcter que s'utilitzarà per separar columnes al fitxer CSV. El "
+"caràcter d'encapsulament es pot ometre quan el contingut no conté el "
+"delimitador."
 
-#: src/Job/Import.php:417
-#, php-format
-msgid "The update mode \"%s\" is unsupported for %s currently."
+#: src/Form/ImportForm.php:107
+msgid "The type of data being imported"
+msgstr "El tipus de dades que s'importen"
+
+#: src/Form/ImportForm.php:112
+msgid "Mixed resources"
+msgstr "Recursos mixtos"
+
+#: src/Form/ImportForm.php:125
+msgid "Automap with simple labels"
+msgstr "Mapatge automàtic amb etiquetes simples"
+
+#: src/Form/ImportForm.php:126
+msgid ""
+"If checked, column headings that match property labels will be mapped "
+"automatically (for example, \"Title\" to dcterms:title)."
 msgstr ""
+"Si està activat, els encapçalaments de columna que coincideixin amb les "
+"etiquetes de propietat es maparan automàticament (per exemple, «Title» amb "
+"dcterms:title)."
 
-#: src/Job/Import.php:451
-#, php-format
-msgid "%d %s were updated (%s): %s."
-msgstr "%d %s s'han actualitzat (%s): %s."
-
-#: src/Job/Import.php:454
-#, php-format
-msgid "None of the %d %s were updated (%s)."
-msgstr "Cap dels %d %s s'han actualitzat (%s)."
-
-#: src/Job/Import.php:487
-#, php-format
-msgid "%d %s were removed: %s."
-msgstr "%d %s s'han suprimit: %s."
-
-#: src/Job/Import.php:505
-#, php-format
-msgid "A media to create is not attached to an item (%s)."
-msgstr "No s'adjunta cap fitxer al recurs (%s)."
-
-#: src/Job/Import.php:507
-msgid "unknown ingester"
-msgstr ""
-
-#: src/Job/Import.php:643
-msgid "A resource type is required to import a resource."
-msgstr "S'ha d'indicar un tipus de recurs per importar un recurs."
-
-#: src/Job/Import.php:1094
-msgid "Resource type is empty."
-msgstr "El tipus de recurs està buit."
-
-#: src/Job/Import.php:1099
-#, php-format
-msgid "Resource type \"%s\" is not managed."
-msgstr ""
-
-#: src/Job/Import.php:1119
-msgid "action"
-msgstr "acció"
-
-#: src/Job/Import.php:1126
-#, php-format
-msgid "The action \"%s\" requires a resource identifier property."
-msgstr ""
-
-#: src/Job/Import.php:1131
-#, php-format
-msgid "The action \"%s\" is not available for resource type \"%s\" currently."
-msgstr ""
-
-#: src/Job/Import.php:1139
-#, php-format
-msgid "The action \"%s\" for unidentified resources is not managed."
-msgstr ""
-
-#: src/Job/Undo.php:22
-#, php-format
-msgid "The job \"Undo\" was stopped: %d/%d resources processed."
-msgstr "La tasca \"Desfer\" s'ha aturat: %d/%d recursos processats."
+#: src/Form/ImportForm.php:141
+msgid "A note about the purpose or source of this import"
+msgstr "Una nota sobre la finalitat o l'origen d'aquesta importació"
 
 #: src/Form/MappingForm.php:87
 msgid ""
 "Assign a resource template to all imported resources. Specific mappings can "
 "override this setting."
 msgstr ""
+"Assigna una plantilla de recurs a tots els recursos importats. Les "
+"assignacions específiques poden sobreescriure aquesta configuració."
 
 #: src/Form/MappingForm.php:110
 msgid ""
 "Assign a resource class to all imported resources. Specific mappings can "
 "override this setting."
 msgstr ""
+"Assigna una classe de recurs a tots els recursos importats. Les assignacions"
+" específiques poden sobreescriure aquesta configuració."
 
 #: src/Form/MappingForm.php:131
 msgid ""
 "If not set, the default owner for new resources will be the current user."
 msgstr ""
+"Si no es configura, el propietari per defecte dels nous recursos serà "
+"l'usuari actual."
 
 #: src/Form/MappingForm.php:139 src/Form/MappingForm.php:145
 msgid "Select a user"
@@ -509,16 +406,20 @@ msgid ""
 "Set visibility for all imported resources. Specific mappings can override "
 "this setting."
 msgstr ""
+"Estableix la visibilitat per a tots els recursos importats. Els mapatges "
+"específics poden sobreescriure aquesta configuració."
 
 #: src/Form/MappingForm.php:173
 msgid "Open/closed to additions"
-msgstr ""
+msgstr "Obert / tancat a addicions"
 
 #: src/Form/MappingForm.php:174 src/Form/MappingForm.php:224
 msgid ""
 "Set whether imported item sets are open to additions. Specific mappings can "
 "override this setting."
 msgstr ""
+"Estableix si els conjunts d'ítems importats estan oberts a afegir-hi "
+"elements. Els mapatges específics poden sobreescriure aquesta configuració."
 
 #: src/Form/MappingForm.php:177 src/Form/MappingForm.php:227
 msgid "Closed"
@@ -526,11 +427,11 @@ msgstr "Tancat"
 
 #: src/Form/MappingForm.php:223
 msgid "Item sets open/closed to additions"
-msgstr ""
+msgstr "Conjunts de recursos oberts / tancats a addicions"
 
 #: src/Form/MappingForm.php:242
 msgid "Item sets for items"
-msgstr ""
+msgstr "Conjunts de recursos per als recursos"
 
 #: src/Form/MappingForm.php:261
 msgid "Sites for items"
@@ -542,13 +443,16 @@ msgstr "Separador multivalor"
 
 #: src/Form/MappingForm.php:272
 msgid "The separator to use for columns with multiple values"
-msgstr ""
+msgstr "El separador que s'usarà per a columnes amb valors múltiples"
 
 #: src/Form/MappingForm.php:287
 msgid ""
 "Language setting to apply to all imported literal data. Individual property "
 "mappings can override the setting here."
 msgstr ""
+"Configuració d'idioma per aplicar a totes les dades literals importades. Els"
+" mapatges individuals de propietats poden sobreescriure aquesta "
+"configuració."
 
 #: src/Form/MappingForm.php:310
 msgid "Create (Each row in the CSV will become a new resource)"
@@ -659,121 +563,252 @@ msgstr ""
 "Per defecte, les files es processen de 20 en 20. En alguns casos, fixar un "
 "valor d'1 pot evitar problemes."
 
-#: src/Form/ImportForm.php:15
-msgid "comma"
-msgstr "coma"
-
-#: src/Form/ImportForm.php:16
-msgid "semi-colon"
-msgstr "punt i coma"
-
-#: src/Form/ImportForm.php:17
-msgid "colon"
-msgstr "dos punts"
-
-#: src/Form/ImportForm.php:18
-msgid "tabulation"
-msgstr "tabulació"
-
-#: src/Form/ImportForm.php:19
-msgid "carriage return"
-msgstr "salt de línia"
-
-#: src/Form/ImportForm.php:20
-msgid "space"
-msgstr "espai"
-
-#: src/Form/ImportForm.php:21
-msgid "pipe"
-msgstr "barra vertical (pleca)"
-
-#: src/Form/ImportForm.php:32
-msgid "double quote"
-msgstr "Cometes dobles"
-
-#: src/Form/ImportForm.php:33
-msgid "single quote"
-msgstr "Cometes simples"
-
-#: src/Form/ImportForm.php:34
-msgid "hash"
-msgstr "coixinet"
-
-#: src/Form/ImportForm.php:58
-msgid "Spreadsheet (csv, tsv or ods)"
-msgstr "Full de càlcul (csv, tsv o ods)"
-
-#: src/Form/ImportForm.php:59
-msgid ""
-"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
-" formats."
-msgstr ""
-"El fitxer CSV, TSV o ODS per carregar. El format recomanat és l'ODS del "
-"LibreOffice."
-
-#: src/Form/ImportForm.php:78
-msgid "CSV column delimiter"
-msgstr "Delimitador de les columnes"
-
-#: src/Form/ImportForm.php:79
-msgid ""
-"A single character that will be used to separate columns in the csv file."
-msgstr "Un únic caràcter que s'utilitzarà per separar columnes al fitxer CSV."
-
-#: src/Form/ImportForm.php:93
-msgid "CSV column enclosure"
-msgstr "Delimitador de les columnes del CSV"
-
-#: src/Form/ImportForm.php:94
-msgid ""
-"A single character that will be used to separate columns in the csv file. "
-"The enclosure can be omitted when the content does not contain the "
-"delimiter."
-msgstr ""
-"Un únic caràcter que s'utilitzarà per separar columnes al fitxer CSV. El "
-"caràcter d'encapsulament es pot ometre quan el contingut no conté el "
-"delimitador."
-
-#: src/Form/ImportForm.php:107
-msgid "The type of data being imported"
-msgstr "El tipus de dades que s'importen"
-
-#: src/Form/ImportForm.php:112
-msgid "Mixed resources"
-msgstr "Recursos mixtos"
-
-#: src/Form/ImportForm.php:125
-msgid "Automap with simple labels"
-msgstr ""
-
-#: src/Form/ImportForm.php:126
-msgid ""
-"If checked, column headings that match property labels will be mapped "
-"automatically (for example, \"Title\" to dcterms:title)."
-msgstr ""
-
-#: src/Form/ImportForm.php:141
-msgid "A note about the purpose or source of this import"
-msgstr ""
-
-#: src/Controller/IndexController.php:97
+#: src/Controller/IndexController.php:100
 msgid "The format of the source cannot be detected."
 msgstr "No s'ha pogut detectar el format de la font."
 
-#: src/Controller/IndexController.php:121
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "El fitxer no és vàlid."
+
+#: src/Controller/IndexController.php:125
 msgid "The file has no headers."
 msgstr "El fitxer no té capçaleres."
 
-#: src/Controller/IndexController.php:164
-#, php-format
-msgid "Importing in background (%sjob #%d%s)"
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
 msgstr ""
 
-#: src/Controller/IndexController.php:177
+#: src/Controller/IndexController.php:173
+#, php-format
+msgid "Importing in background (%sjob #%d%s)"
+msgstr "S'està important en segon pla (%sprocés #%d%s)"
+
+#: src/Controller/IndexController.php:187
 msgid "Invalid settings."
 msgstr "Paràmetres invàlids"
 
-#: src/Controller/IndexController.php:193
+#: src/Controller/IndexController.php:203
 #, php-format
 msgid "Undo in progress in the following jobs: %s"
 msgstr "S'estan desfent els processos següents: %s"
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "Dades del conjunt de recursos"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "Dades del recurs"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "\"%s\" no és un tipus de recurs vàlid."
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr "\"%s\" (%s) no és un conjunt de recursos vàlid."
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr "Es requereix un identificador per a l'acció \"%s\"."
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr "\"%s\" (%s) no és un identificador vàlid."
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "\"%s\" (%s) no és un identificador per al recurs vàlid."
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "\"%s\" no és un nom vàlid per a la plantilla del recurs."
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr ""
+"\"%s\" no és una classe vàlida per al recurs. Les classes dels recursos han "
+"d'existir en algun dels vocabularis."
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "\"%s\" no és un email vàlid."
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr "Dades del fitxer"
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr "\"%s\" (%s) no és un recurs vàlid."
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "Dades del recurs"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "Informació de l'usuari"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr "La font no està definida."
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "La font és buida."
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "Cap fitxer per processar."
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr "No totes les files coincideixen amb el nombre de columnes."
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "El fitxer no té la codificació UTF-8."
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr ""
+"Per processar la importació d'un fitxer %s , calen les extensions de PHP "
+"\"zip\" i \"xml\"."
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "crea"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr "afegir al final"
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "revisa"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "actualitza"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "reemplaça"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "suprimeix"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "salta"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "El fitxer sembla que estigui buit."
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr "La tasca \"Importa\" s'ha aturat: %d files processades."
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d les línies en blanc s'obviaran."
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr ""
+"Els identificadors següents no estan associats a cap recurs i s'han omès: "
+"\"%s\"."
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr "El mode d'actualització \"%s\" no és compatible actualment per a %s ."
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr "%d %s s'han actualitzat (%s): %s."
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr "Cap dels %d %s s'han actualitzat (%s)."
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d %s s'han suprimit: %s."
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr "No s'adjunta cap fitxer al recurs (%s)."
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr "Mètode d'ingesta desconegut"
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr "S'ha d'indicar un tipus de recurs per importar un recurs."
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "El tipus de recurs està buit."
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr "El tipus de recurs \"%s\" no està gestionat."
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "acció"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr "L'acció \"%s\" requereix una propietat amb l'identificar del recurs."
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr ""
+"L'acció \"%s\" no es troba actualment disponible per al tipus de recurs "
+"\"%s\"."
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr "L'acció \"%s\" per a recursos no identificats no està gestionada."
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
+msgstr "La tasca \"Desfer\" s'ha aturat: %d/%d recursos processats."

@@ -7,16 +7,17 @@
 # María Jesús Colmenero <mjcolmenero@gmail.com>, 2018
 # Carlos Rivera <Robertohernande9z9@hotmail.com>, 2019
 # Darío Hereñú, 2022
-# Alfonso Montejo <almontejor@gmail.com>, 2023
+# 2b019265641dfb6bf87696b9851ef6cd_2798cfc <e6832017c56bb8e26082a549400c6ce9_896430>, 2023
+# John Flatness <john@omeka.org>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-01-25 15:33-0500\n"
+"POT-Creation-Date: 2026-12-14 14:23-0500\n"
 "PO-Revision-Date: 2017-09-14 20:14+0000\n"
-"Last-Translator: Alfonso Montejo <almontejor@gmail.com>, 2023\n"
+"Last-Translator: John Flatness <john@omeka.org>, 2026\n"
 "Language-Team: Spanish (https://app.transifex.com/omeka/teams/14184/es/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -29,8 +30,8 @@ msgid "Add mapping: "
 msgstr "Añadir mapeado:"
 
 #: view/common/options-sidebar.phtml:4
-msgid "Batch edit column options:"
-msgstr "Editar en lote las opciones de columna:"
+msgid "Batch edit column options"
+msgstr "Editar en lote las opciones de columna"
 
 #: view/common/options-sidebar.phtml:5
 msgid "Column options:"
@@ -275,229 +276,104 @@ msgstr "Visibilidad pública/privada"
 msgid "Users info"
 msgstr "Información de usuarios"
 
-#: src/Mapping/ItemSetMapping.php:8
-msgid "Item set data"
-msgstr "Conjunto de datos del elemento"
+#: src/Form/ImportForm.php:15
+msgid "comma"
+msgstr "coma"
 
-#: src/Mapping/UserMapping.php:8
-msgid "User info"
-msgstr "Información del usuario"
+#: src/Form/ImportForm.php:16
+msgid "semi-colon"
+msgstr "punto y coma"
 
-#: src/Mapping/ItemMapping.php:8
-msgid "Item data"
-msgstr "Datos del elemento"
+#: src/Form/ImportForm.php:17
+msgid "colon"
+msgstr "dos puntos"
 
-#: src/Mapping/ResourceMapping.php:9
-msgid "Resource data"
-msgstr "Dato del recurso"
+#: src/Form/ImportForm.php:18
+msgid "tabulation"
+msgstr "tabulación"
 
-#: src/Mapping/ResourceMapping.php:64
-#, php-format
-msgid "\"%s\" is not a valid resource type."
-msgstr "\"%s\" no es un tipo de recurso válido."
+#: src/Form/ImportForm.php:19
+msgid "carriage return"
+msgstr "salto de línea"
 
-#: src/Mapping/PropertyMapping.php:133
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource."
-msgstr ""
+#: src/Form/ImportForm.php:20
+msgid "space"
+msgstr "barra espaciadora"
 
-#: src/Mapping/AbstractResourceMapping.php:240
-#, php-format
-msgid "\"%s\" (%s) is not a valid item set."
-msgstr "\"%s\" (%s) no es un conjunto de items válido."
+#: src/Form/ImportForm.php:21
+msgid "pipe"
+msgstr "pipe"
 
-#: src/Mapping/AbstractResourceMapping.php:262
-#, php-format
-msgid "An item identifier is required to process action \"%s\"."
-msgstr "Un identificador de item es requerido para procesar acción \"%s\"."
+#: src/Form/ImportForm.php:32
+msgid "double quote"
+msgstr "doble comillas"
 
-#: src/Mapping/AbstractResourceMapping.php:275
-#, php-format
-msgid "\"%s\" (%s) is not a valid item identifier."
-msgstr "\"%s\" (%s) no es un identificador de item válido."
+#: src/Form/ImportForm.php:33
+msgid "single quote"
+msgstr "comillas individuales"
 
-#: src/Mapping/AbstractResourceMapping.php:289
-#, php-format
-msgid "\"%s\" (%s) is not a valid resource identifier."
-msgstr "\"%s\" (%s) no es un identificador de recurso válido."
+#: src/Form/ImportForm.php:34
+msgid "hash"
+msgstr "hash"
 
-#: src/Mapping/AbstractResourceMapping.php:303
-#: src/Mapping/AbstractResourceMapping.php:310
-#, php-format
-msgid "\"%s\" is not a valid Resource Template name."
-msgstr "\"%s\"  no es un recursos válido para un nombre de plantilla."
+#: src/Form/ImportForm.php:58
+msgid "Spreadsheet (csv, tsv or ods)"
+msgstr "Hoja de cálculo (csv, tsv u ods)"
 
-#: src/Mapping/AbstractResourceMapping.php:323
-#: src/Mapping/AbstractResourceMapping.php:332
-#, php-format
+#: src/Form/ImportForm.php:59
 msgid ""
-"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
-" on the Vocabularies page."
+"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
+" formats."
 msgstr ""
-"\"%s\" no es una clase de recurso válida. Las Clases de recursos deben ser "
-"una Clase que se encuentra en la página de Vocabularios."
+"Archivo CSV, TSV o ODS para subir. Se recomienda LibreOffice para formatos "
+"compatibles."
 
-#: src/Mapping/AbstractResourceMapping.php:346
-#: src/Mapping/AbstractResourceMapping.php:353
-#, php-format
-msgid "\"%s\" is not a valid user email address."
-msgstr "\"%s\" no es una dirección válida de correo electrónico."
+#: src/Form/ImportForm.php:78
+msgid "CSV column delimiter"
+msgstr "Delimitador de columna CSV"
 
-#: src/Mapping/MediaMapping.php:8
-msgid "Media data"
-msgstr "Datos del medio"
-
-#: src/Source/CsvFile.php:84
-msgid "File is not UTF-8 encoded."
-msgstr "El archivo no está codificado en UTF-8."
-
-#: src/Source/AbstractSpreadsheet.php:34
-#, php-format
+#: src/Form/ImportForm.php:79
 msgid ""
-"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
-"required."
-msgstr ""
-"Para procesar la importación de un archivo %s, las extensiones de php "
-"\"zip\" y \"XML\" son requeridas."
+"A single character that will be used to separate columns in the csv file."
+msgstr "Carácter que se usará para separar las columnas en el archivo CSV."
 
-#: src/Source/AbstractSource.php:74
-msgid "The source is undefined."
-msgstr "El recurso no está definido."
+#: src/Form/ImportForm.php:93
+msgid "CSV column enclosure"
+msgstr "Limitador de columna CSV"
 
-#: src/Source/AbstractSource.php:79
-msgid "The source is empty."
-msgstr "La fuente está vacía."
-
-#: src/Source/AbstractSource.php:85
-msgid "No file to process."
-msgstr "No hay archivo para procesar."
-
-#: src/Source/AbstractSource.php:92
-msgid "The rows are not all the same number of columns."
-msgstr "No todas las filas contienen el mismo número de columnas."
-
-#: src/Job/Import.php:16
-msgid "create"
-msgstr "crear"
-
-#: src/Job/Import.php:17
-msgid "append"
-msgstr "agregar"
-
-#: src/Job/Import.php:18
-msgid "revise"
-msgstr "revisar"
-
-#: src/Job/Import.php:19
-msgid "update"
-msgstr "actualizar"
-
-#: src/Job/Import.php:20
-msgid "replace"
-msgstr "reemplaza"
-
-#: src/Job/Import.php:21
-msgid "delete"
-msgstr "borrar"
-
-#: src/Job/Import.php:22
-msgid "skip"
-msgstr "omitir"
-
-#: src/Job/Import.php:149
-msgid "The file seems empty."
-msgstr "El archivo parece estar vacío."
-
-#: src/Job/Import.php:158 src/Controller/IndexController.php:114
-msgid "The file is not valid."
-msgstr "El archivo no es válido."
-
-#: src/Job/Import.php:199
-#, php-format
-msgid "The job \"Import\" was stopped: %d rows processed."
-msgstr "La tarea \"Importar\" fue interrumpida: %d filas procesadas."
-
-#: src/Job/Import.php:210
-#, php-format
-msgid "%d empty lines were skipped."
-msgstr "%d líneas vacías fueron omitidas."
-
-#: src/Job/Import.php:290 src/Job/Import.php:319
-#, php-format
+#: src/Form/ImportForm.php:94
 msgid ""
-"The following identifiers are not associated with a resource and were "
-"skipped: \"%s\"."
+"A single character that will be used to separate columns in the csv file. "
+"The enclosure can be omitted when the content does not contain the "
+"delimiter."
 msgstr ""
-"No están asociados a un recurso, por tanto se omitieron los identificadores "
-"siguientes: \"%s\"."
+"Un solo carácter que se usará para separar las columnas en el archivo CSV. "
+"El limitante se puede omitir cuando el contenido no contiene el delimitador."
 
-#: src/Job/Import.php:417
-#, php-format
-msgid "The update mode \"%s\" is unsupported for %s currently."
-msgstr "El modo de actualización \"%s\" no es compatible para %s actualmente."
+#: src/Form/ImportForm.php:107
+msgid "The type of data being imported"
+msgstr "El tipo de datos siendo importado"
 
-#: src/Job/Import.php:451
-#, php-format
-msgid "%d %s were updated (%s): %s."
-msgstr "%d %s fueron actualizadas (%s): %s."
+#: src/Form/ImportForm.php:112
+msgid "Mixed resources"
+msgstr "recursos mixtos"
 
-#: src/Job/Import.php:454
-#, php-format
-msgid "None of the %d %s were updated (%s)."
-msgstr "Ninguno de los %d %s se actualizó (%s)."
+#: src/Form/ImportForm.php:125
+msgid "Automap with simple labels"
+msgstr "Automap con etiquetas simples"
 
-#: src/Job/Import.php:487
-#, php-format
-msgid "%d %s were removed: %s."
-msgstr "%d %s fueron quitadas: %s."
-
-#: src/Job/Import.php:505
-#, php-format
-msgid "A media to create is not attached to an item (%s)."
-msgstr "Medio ha crear no está asociado a un elemento (%s)."
-
-#: src/Job/Import.php:507
-msgid "unknown ingester"
-msgstr "forma de incorporación desconocida"
-
-#: src/Job/Import.php:643
-msgid "A resource type is required to import a resource."
-msgstr "Se requiere un tipo de recurso para importar un recurso."
-
-#: src/Job/Import.php:1094
-msgid "Resource type is empty."
-msgstr "El tipo de recurso está vacío."
-
-#: src/Job/Import.php:1099
-#, php-format
-msgid "Resource type \"%s\" is not managed."
-msgstr "El tipo de recurso \"%s\" no se gestiona."
-
-#: src/Job/Import.php:1119
-msgid "action"
-msgstr "acción"
-
-#: src/Job/Import.php:1126
-#, php-format
-msgid "The action \"%s\" requires a resource identifier property."
-msgstr "La acción \"%s\" requiere una propiedad de identificador de recursos."
-
-#: src/Job/Import.php:1131
-#, php-format
-msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+#: src/Form/ImportForm.php:126
+msgid ""
+"If checked, column headings that match property labels will be mapped "
+"automatically (for example, \"Title\" to dcterms:title)."
 msgstr ""
-"La acción \"%s\" no está disponible para el tipo de recurso \"%s\" "
-"actualmente."
+"Si está marcada, los encabezados de columna que coinciden con las etiquetas "
+"de propiedad se asignarán automáticamente (por ejemplo, \"titulo\" a "
+"dcterms: titulo)."
 
-#: src/Job/Import.php:1139
-#, php-format
-msgid "The action \"%s\" for unidentified resources is not managed."
-msgstr "Acción \"%s\" para recursos no identificados no se gestiona."
-
-#: src/Job/Undo.php:22
-#, php-format
-msgid "The job \"Undo\" was stopped: %d/%d resources processed."
-msgstr "La tarea \"Anular\" fue interrumpida: %d/%d recursos procesados."
+#: src/Form/ImportForm.php:141
+msgid "A note about the purpose or source of this import"
+msgstr "Nota sobre el propósito o la fuente de esta importación"
 
 #: src/Form/MappingForm.php:87
 msgid ""
@@ -678,123 +554,252 @@ msgstr ""
 "Por defecto, las filas se procesan en 20. En algunos casos, establecer un "
 "valor de 1 para  evitar inconvenientes."
 
-#: src/Form/ImportForm.php:15
-msgid "comma"
-msgstr "coma"
-
-#: src/Form/ImportForm.php:16
-msgid "semi-colon"
-msgstr "punto y coma"
-
-#: src/Form/ImportForm.php:17
-msgid "colon"
-msgstr "dos puntos"
-
-#: src/Form/ImportForm.php:18
-msgid "tabulation"
-msgstr "tabulación"
-
-#: src/Form/ImportForm.php:19
-msgid "carriage return"
-msgstr "salto de línea"
-
-#: src/Form/ImportForm.php:20
-msgid "space"
-msgstr "barra espaciadora"
-
-#: src/Form/ImportForm.php:21
-msgid "pipe"
-msgstr "pipe"
-
-#: src/Form/ImportForm.php:32
-msgid "double quote"
-msgstr "doble comillas"
-
-#: src/Form/ImportForm.php:33
-msgid "single quote"
-msgstr "comillas individuales"
-
-#: src/Form/ImportForm.php:34
-msgid "hash"
-msgstr "hash"
-
-#: src/Form/ImportForm.php:58
-msgid "Spreadsheet (csv, tsv or ods)"
-msgstr "Hoja de cálculo (csv, tsv u ods)"
-
-#: src/Form/ImportForm.php:59
-msgid ""
-"The CSV, TSV or ODS file to upload. LibreOffice is recommended for compliant"
-" formats."
-msgstr ""
-"Archivo CSV, TSV o ODS para subir. Se recomienda LibreOffice para formatos "
-"compatibles."
-
-#: src/Form/ImportForm.php:78
-msgid "CSV column delimiter"
-msgstr "Delimitador de columna CSV"
-
-#: src/Form/ImportForm.php:79
-msgid ""
-"A single character that will be used to separate columns in the csv file."
-msgstr "Carácter que se usará para separar las columnas en el archivo CSV."
-
-#: src/Form/ImportForm.php:93
-msgid "CSV column enclosure"
-msgstr "Limitador de columna CSV"
-
-#: src/Form/ImportForm.php:94
-msgid ""
-"A single character that will be used to separate columns in the csv file. "
-"The enclosure can be omitted when the content does not contain the "
-"delimiter."
-msgstr ""
-"Un solo carácter que se usará para separar las columnas en el archivo CSV. "
-"El limitante se puede omitir cuando el contenido no contiene el delimitador."
-
-#: src/Form/ImportForm.php:107
-msgid "The type of data being imported"
-msgstr "El tipo de datos siendo importado"
-
-#: src/Form/ImportForm.php:112
-msgid "Mixed resources"
-msgstr "recursos mixtos"
-
-#: src/Form/ImportForm.php:125
-msgid "Automap with simple labels"
-msgstr "Automap con etiquetas simples"
-
-#: src/Form/ImportForm.php:126
-msgid ""
-"If checked, column headings that match property labels will be mapped "
-"automatically (for example, \"Title\" to dcterms:title)."
-msgstr ""
-"Si está marcada, los encabezados de columna que coinciden con las etiquetas "
-"de propiedad se asignarán automáticamente (por ejemplo, \"titulo\" a "
-"dcterms: titulo)."
-
-#: src/Form/ImportForm.php:141
-msgid "A note about the purpose or source of this import"
-msgstr "Nota sobre el propósito o la fuente de esta importación"
-
-#: src/Controller/IndexController.php:97
+#: src/Controller/IndexController.php:100
 msgid "The format of the source cannot be detected."
 msgstr "El formato de la fuente no puede ser detectado."
 
-#: src/Controller/IndexController.php:121
+#: src/Controller/IndexController.php:118 src/Job/Import.php:158
+msgid "The file is not valid."
+msgstr "El archivo no es válido."
+
+#: src/Controller/IndexController.php:125
 msgid "The file has no headers."
 msgstr "El archivo no posee cabeceras."
 
-#: src/Controller/IndexController.php:164
+#: src/Controller/IndexController.php:157
+msgid "Invalid file path."
+msgstr ""
+
+#: src/Controller/IndexController.php:173
 #, php-format
 msgid "Importing in background (%sjob #%d%s)"
 msgstr "Importación en segundo plano (tarea %s #%d%s)"
 
-#: src/Controller/IndexController.php:177
+#: src/Controller/IndexController.php:187
 msgid "Invalid settings."
 msgstr "Ajustes no válidos."
 
-#: src/Controller/IndexController.php:193
+#: src/Controller/IndexController.php:203
 #, php-format
 msgid "Undo in progress in the following jobs: %s"
 msgstr "Anular progreso en las siguientes tareas: %s"
+
+#: src/Mapping/ItemSetMapping.php:8
+msgid "Item set data"
+msgstr "Conjunto de datos del elemento"
+
+#: src/Mapping/ResourceMapping.php:9
+msgid "Resource data"
+msgstr "Dato del recurso"
+
+#: src/Mapping/ResourceMapping.php:64
+#, php-format
+msgid "\"%s\" is not a valid resource type."
+msgstr "\"%s\" no es un tipo de recurso válido."
+
+#: src/Mapping/AbstractResourceMapping.php:240
+#, php-format
+msgid "\"%s\" (%s) is not a valid item set."
+msgstr "\"%s\" (%s) no es un conjunto de items válido."
+
+#: src/Mapping/AbstractResourceMapping.php:262
+#, php-format
+msgid "An item identifier is required to process action \"%s\"."
+msgstr "Un identificador de item es requerido para procesar acción \"%s\"."
+
+#: src/Mapping/AbstractResourceMapping.php:275
+#, php-format
+msgid "\"%s\" (%s) is not a valid item identifier."
+msgstr "\"%s\" (%s) no es un identificador de item válido."
+
+#: src/Mapping/AbstractResourceMapping.php:289
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource identifier."
+msgstr "\"%s\" (%s) no es un identificador de recurso válido."
+
+#: src/Mapping/AbstractResourceMapping.php:303
+#: src/Mapping/AbstractResourceMapping.php:310
+#, php-format
+msgid "\"%s\" is not a valid Resource Template name."
+msgstr "\"%s\"  no es un recursos válido para un nombre de plantilla."
+
+#: src/Mapping/AbstractResourceMapping.php:323
+#: src/Mapping/AbstractResourceMapping.php:332
+#, php-format
+msgid ""
+"\"%s\" is not a valid resource class. Resource Classes must be a Class found"
+" on the Vocabularies page."
+msgstr ""
+"\"%s\" no es una clase de recurso válida. Las Clases de recursos deben ser "
+"una Clase que se encuentra en la página de Vocabularios."
+
+#: src/Mapping/AbstractResourceMapping.php:346
+#: src/Mapping/AbstractResourceMapping.php:353
+#, php-format
+msgid "\"%s\" is not a valid user email address."
+msgstr "\"%s\" no es una dirección válida de correo electrónico."
+
+#: src/Mapping/MediaMapping.php:8
+msgid "Media data"
+msgstr "Datos del medio"
+
+#: src/Mapping/PropertyMapping.php:133
+#, php-format
+msgid "\"%s\" (%s) is not a valid resource."
+msgstr ""
+
+#: src/Mapping/ItemMapping.php:8
+msgid "Item data"
+msgstr "Datos del elemento"
+
+#: src/Mapping/UserMapping.php:8
+msgid "User info"
+msgstr "Información del usuario"
+
+#: src/Source/AbstractSource.php:74
+msgid "The source is undefined."
+msgstr "El recurso no está definido."
+
+#: src/Source/AbstractSource.php:79
+msgid "The source is empty."
+msgstr "La fuente está vacía."
+
+#: src/Source/AbstractSource.php:85
+msgid "No file to process."
+msgstr "No hay archivo para procesar."
+
+#: src/Source/AbstractSource.php:92
+msgid "The rows are not all the same number of columns."
+msgstr "No todas las filas contienen el mismo número de columnas."
+
+#: src/Source/CsvFile.php:84
+msgid "File is not UTF-8 encoded."
+msgstr "El archivo no está codificado en UTF-8."
+
+#: src/Source/AbstractSpreadsheet.php:27
+#, php-format
+msgid ""
+"To process import of a %s file, the php extensions \"zip\" and \"xml\" are "
+"required."
+msgstr ""
+"Para procesar la importación de un archivo %s, las extensiones de php "
+"\"zip\" y \"XML\" son requeridas."
+
+#: src/Job/Import.php:16
+msgid "create"
+msgstr "crear"
+
+#: src/Job/Import.php:17
+msgid "append"
+msgstr "agregar"
+
+#: src/Job/Import.php:18
+msgid "revise"
+msgstr "revisar"
+
+#: src/Job/Import.php:19
+msgid "update"
+msgstr "actualizar"
+
+#: src/Job/Import.php:20
+msgid "replace"
+msgstr "reemplaza"
+
+#: src/Job/Import.php:21
+msgid "delete"
+msgstr "borrar"
+
+#: src/Job/Import.php:22
+msgid "skip"
+msgstr "omitir"
+
+#: src/Job/Import.php:149
+msgid "The file seems empty."
+msgstr "El archivo parece estar vacío."
+
+#: src/Job/Import.php:199
+#, php-format
+msgid "The job \"Import\" was stopped: %d rows processed."
+msgstr "La tarea \"Importar\" fue interrumpida: %d filas procesadas."
+
+#: src/Job/Import.php:210
+#, php-format
+msgid "%d empty lines were skipped."
+msgstr "%d líneas vacías fueron omitidas."
+
+#: src/Job/Import.php:290 src/Job/Import.php:319
+#, php-format
+msgid ""
+"The following identifiers are not associated with a resource and were "
+"skipped: \"%s\"."
+msgstr ""
+"No están asociados a un recurso, por tanto se omitieron los identificadores "
+"siguientes: \"%s\"."
+
+#: src/Job/Import.php:417
+#, php-format
+msgid "The update mode \"%s\" is unsupported for %s currently."
+msgstr "El modo de actualización \"%s\" no es compatible para %s actualmente."
+
+#: src/Job/Import.php:451
+#, php-format
+msgid "%d %s were updated (%s): %s."
+msgstr "%d %s fueron actualizadas (%s): %s."
+
+#: src/Job/Import.php:454
+#, php-format
+msgid "None of the %d %s were updated (%s)."
+msgstr "Ninguno de los %d %s se actualizó (%s)."
+
+#: src/Job/Import.php:487
+#, php-format
+msgid "%d %s were removed: %s."
+msgstr "%d %s fueron quitadas: %s."
+
+#: src/Job/Import.php:505
+#, php-format
+msgid "A media to create is not attached to an item (%s)."
+msgstr "Medio ha crear no está asociado a un elemento (%s)."
+
+#: src/Job/Import.php:507
+msgid "unknown ingester"
+msgstr "forma de incorporación desconocida"
+
+#: src/Job/Import.php:663
+msgid "A resource type is required to import a resource."
+msgstr "Se requiere un tipo de recurso para importar un recurso."
+
+#: src/Job/Import.php:1105
+msgid "Resource type is empty."
+msgstr "El tipo de recurso está vacío."
+
+#: src/Job/Import.php:1110
+#, php-format
+msgid "Resource type \"%s\" is not managed."
+msgstr "El tipo de recurso \"%s\" no se gestiona."
+
+#: src/Job/Import.php:1130
+msgid "action"
+msgstr "acción"
+
+#: src/Job/Import.php:1137
+#, php-format
+msgid "The action \"%s\" requires a resource identifier property."
+msgstr "La acción \"%s\" requiere una propiedad de identificador de recursos."
+
+#: src/Job/Import.php:1142
+#, php-format
+msgid "The action \"%s\" is not available for resource type \"%s\" currently."
+msgstr ""
+"La acción \"%s\" no está disponible para el tipo de recurso \"%s\" "
+"actualmente."
+
+#: src/Job/Import.php:1150
+#, php-format
+msgid "The action \"%s\" for unidentified resources is not managed."
+msgstr "Acción \"%s\" para recursos no identificados no se gestiona."
+
+#: src/Job/Undo.php:22
+#, php-format
+msgid "The job \"Undo\" was stopped: %d/%d resources processed."
+msgstr "La tarea \"Anular\" fue interrumpida: %d/%d recursos procesados."
